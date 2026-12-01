@@ -172,12 +172,20 @@
   </url>
   <url>
     <loc>https://travizperu.com/es/blog/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/es/blog/villa-en-costa-rica-para-grupos/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/villa-en-costa-rica-para-grupos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/es/blog/villa-en-costa-rica-para-grupos/"/>
   </url>
   <url>
     <loc>https://travizperu.com/blog/huayna-picchu-or-machu-picchu-mountain/</loc>
