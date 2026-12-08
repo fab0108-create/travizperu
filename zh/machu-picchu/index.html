@@ -81,15 +81,18 @@ article a { color: var(--gold-light); }
 .cta-box { background: var(--dark2); border: 1px solid rgba(201,168,76,0.25); padding: 2.5rem; text-align: center; margin-top: 3rem; }
 .cta-box p { font-family: var(--font-body); font-size: 1.2rem; color: var(--white); margin-bottom: 1.5rem; }
 .btn-row { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-.btn-primary { font-family: var(--font-ui); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; background: var(--gold); color: var(--black); padding: 1rem 2.2rem; text-decoration: none; transition: all 0.3s; display: inline-block; }
+.btn-primary { font-family: var(--font-ui); font-size: 0.95rem; letter-spacing: 0.02em; text-transform: none; background: var(--gold); color: var(--black); padding: 1rem 1.4rem; text-decoration: none; transition: all 0.3s; display: inline-block; line-height: 1.35; }
 .btn-primary:hover { background: var(--gold-light); }
-.whatsapp-btn { display: inline-flex; align-items: center; gap: 0.6rem; background: #25D366; color: #fff; font-family: var(--font-ui); font-size: 0.78rem; letter-spacing: 0.15em; text-transform: uppercase; padding: 1rem 2rem; text-decoration: none; }
+.whatsapp-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; background: #25D366; color: #fff; font-family: var(--font-ui); font-size: 0.95rem; letter-spacing: 0.02em; text-transform: none; padding: 1rem 1.4rem; text-decoration: none; line-height: 1.35; }
 .whatsapp-btn:hover { background: #20b858; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 0.7rem 1rem; justify-content: center; max-width: 920px; margin: 0 auto 1rem; }
 .foot-links a { color: var(--gold); text-decoration: none; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; }
 footer { border-top: 1px solid rgba(201,168,76,0.1); padding: 2.5rem 4rem; text-align: center; font-family: var(--font-ui); font-size: 0.7rem; letter-spacing: 0.1em; color: rgba(136,136,128,0.5); }
 footer a { color: var(--gold); text-decoration: none; }
 @media (max-width: 700px) {
+  .btn-row{flex-direction:column;align-items:stretch}
+  .btn-primary,.whatsapp-btn{width:100%;text-align:center;justify-content:center;box-sizing:border-box}
+
   nav { padding: 1rem 1.5rem; }
   .hero-img { padding: 2rem 1.5rem; }
   .photo-credit { padding-left: 1.5rem; padding-right: 1.5rem; }
@@ -158,8 +161,8 @@ article h2, article h3 { letter-spacing: 0; line-height: 1.4; }
 <div class="cta-box">
 <p>在安排马丘比丘？让我们按您来设计这一天。</p>
 <div class="btn-row">
-<a href="/zh/#contact" class="btn-primary">索取方案</a>
-<a href="https://wa.me/51982521128?text=%E6%82%A8%E5%A5%BD%EF%BC%8CFrancisco%E3%80%82%E6%88%91%E6%83%B3%E5%AE%89%E6%8E%92%E4%B8%80%E6%AC%A1%E7%A7%81%E4%BA%BA%E7%9A%84%E9%A9%AC%E4%B8%98%E6%AF%94%E4%B8%98%E5%8F%82%E8%A7%82%E3%80%82" class="whatsapp-btn">在 WhatsApp 上交谈</a>
+<a href="/zh/#contact" class="btn-primary">获取我的定制报价</a>
+<a href="https://wa.me/51982521128?text=%E6%82%A8%E5%A5%BD%EF%BC%8CFrancisco%EF%BC%8C%E6%88%91%E6%83%B3%E9%A2%84%E7%BA%A6%E4%B8%80%E6%AC%A1%E8%A7%86%E9%A2%91%E9%80%9A%E8%AF%9D%EF%BC%8C%E8%81%8A%E8%81%8A%E4%B8%80%E6%AC%A1%E7%A7%81%E4%BA%BA%E7%9A%84%E7%A7%98%E9%B2%81%E8%A1%8C%E7%A8%8B%E3%80%82" class="whatsapp-btn">与 Francisco 预约视频通话</a>
 </div>
 </div>
 

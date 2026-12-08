@@ -102,15 +102,18 @@ article a { color: var(--gold-light); }
 .cta-box { background: var(--dark2); border: 1px solid rgba(201,168,76,0.25); padding: 2.5rem; text-align: center; margin-top: 3rem; }
 .cta-box p { font-family: var(--font-body); font-size: 1.2rem; color: var(--white); margin-bottom: 1.5rem; }
 .btn-row { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-.btn-primary { font-family: var(--font-ui); font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; background: var(--gold); color: var(--black); padding: 1rem 2.2rem; text-decoration: none; transition: all 0.3s; display: inline-block; }
+.btn-primary { font-family: var(--font-ui); font-size: 0.95rem; letter-spacing: 0.02em; text-transform: none; background: var(--gold); color: var(--black); padding: 1rem 1.4rem; text-decoration: none; transition: all 0.3s; display: inline-block; line-height: 1.35; }
 .btn-primary:hover { background: var(--gold-light); }
-.whatsapp-btn { display: inline-flex; align-items: center; gap: 0.6rem; background: #25D366; color: #fff; font-family: var(--font-ui); font-size: 0.78rem; letter-spacing: 0.15em; text-transform: uppercase; padding: 1rem 2rem; text-decoration: none; }
+.whatsapp-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; background: #25D366; color: #fff; font-family: var(--font-ui); font-size: 0.95rem; letter-spacing: 0.02em; text-transform: none; padding: 1rem 1.4rem; text-decoration: none; line-height: 1.35; }
 .whatsapp-btn:hover { background: #20b858; }
 .foot-links { display: flex; flex-wrap: wrap; gap: 0.7rem 1rem; justify-content: center; max-width: 920px; margin: 0 auto 1rem; }
 .foot-links a { color: var(--gold); text-decoration: none; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; }
 footer { border-top: 1px solid rgba(201,168,76,0.1); padding: 2.5rem 4rem; text-align: center; font-family: var(--font-ui); font-size: 0.7rem; letter-spacing: 0.1em; color: rgba(136,136,128,0.5); }
 footer a { color: var(--gold); text-decoration: none; }
 @media (max-width: 700px) {
+  .btn-row{flex-direction:column;align-items:stretch}
+  .btn-primary,.whatsapp-btn{width:100%;text-align:center;justify-content:center;box-sizing:border-box}
+
   nav { padding: 1rem 1.5rem; }
   .hero-img { padding: 2rem 1.5rem; }
   .photo-credit { padding-left: 1.5rem; padding-right: 1.5rem; }
@@ -224,10 +227,10 @@ footer a { color: var(--gold); text-decoration: none; }
 <p>Daily entries are capped, and each ticket is for one circuit and one time. The dry season, roughly May to September, is the busiest. Huayna Picchu and Machu Picchu Mountain use separate limited permits.</p>
 
 <div class="cta-box">
-<p>Planning Machu Picchu? Let's design the day around you.</p>
+<p>Tell us your dates and what matters to you. Francisco, founder of TravizPeru, will design your route and send you a personal proposal.</p>
 <div class="btn-row">
-<a href="https://travizperu.com/#contact" class="btn-primary">Request a Quote</a>
-<a href="https://wa.me/51982521128?text=Hi%20Francisco%2C%20I%27d%20like%20to%20plan%20a%20private%20visit%20to%20Machu%20Picchu." class="whatsapp-btn">Chat on WhatsApp</a>
+<a href="https://travizperu.com/#contact" class="btn-primary">Get my tailor-made quote</a>
+<a href="https://wa.me/51982521128?text=Hi%20Francisco%2C%20I%27d%20like%20to%20book%20a%20video%20call%20about%20a%20private%20trip%20to%20Peru." class="whatsapp-btn">Book a video call with Francisco</a>
 </div>
 </div>
 

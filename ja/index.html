@@ -25,7 +25,7 @@
 <meta name="twitter:image" content="https://travizperu.com/images/machu-picchu.webp?v=20261030">
 <title>TravizPeru — プライベートなペルーを、あなたのためだけに</title>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"TravelAgency","name":"TravizPeru","url":"https://travizperu.com/ja/","image":"https://travizperu.com/images/machu-picchu.webp?v=20261030","description":"すべてがプライベートで、オーダーメイドのペルーの旅。Francisco Arriz Barrantes がリマで組み立てます。ペルーの観光に二十二年。APOTUR会員、番号 AP030-11。マチュピチュ、聖なる谷、リマ、チチカカ湖。","inLanguage":"ja","founder":{"@type":"Person","name":"Francisco Arriz Barrantes"},"telephone":"+51982521128","email":"travizperu@gmail.com","areaServed":"Peru","address":{"@type":"PostalAddress","addressLocality":"Lima","addressCountry":"PE"},"sameAs":["https://www.facebook.com/share/18gXzzizA2/","https://www.instagram.com/travizperu/"]}
+{"@context":"https://schema.org","@type":"TravelAgency","name":"TravizPeru","url":"https://travizperu.com/ja/","image":"https://travizperu.com/images/machu-picchu.webp?v=20261030","description":"すべてがプライベートで、オーダーメイドのペルーの旅。Francisco Arriz Barrantes がリマで組み立てます。ペルーの観光に二十二年。APOTUR会員、番号 AP030-11。マチュピチュ、聖なる谷、リマ、チチカカ湖。","inLanguage":"ja","founder":{"@type":"Person","name":"Francisco Arriz Barrantes"},"telephone":"+51982521128","email":"travizperu@gmail.com","areaServed":"Peru","address":{"@type":"PostalAddress","addressLocality":"Lima","addressCountry":"PE"},"sameAs":["https://www.facebook.com/people/Travizperu/61589856420423/","https://www.instagram.com/travizperu/"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -79,18 +79,22 @@ nav.scrolled .lang-btn:hover{border-color:var(--gold);color:var(--gold)}
 nav.scrolled .lang-btn.is-on{border-color:var(--gold);color:var(--gold);background:var(--gold-bg)}
 
 /* ─── HERO ─── */
-#hero{position:relative;height:100vh;min-height:640px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:7.2rem 0 4.5rem}
 .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 50%}
 .hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,8,.4) 0%,rgba(8,8,8,.1) 24%,rgba(8,8,8,.16) 58%,rgba(8,8,8,.34) 100%),radial-gradient(ellipse at 50% 48%,rgba(8,8,8,.4) 0%,rgba(8,8,8,.08) 58%)}
 .hero-credit{position:absolute;left:1.2rem;bottom:.85rem;z-index:3;max-width:min(92vw,34rem);font-size:.64rem;letter-spacing:.02em;line-height:1.4;color:rgba(255,255,255,.62)}
 .hero-credit a{color:rgba(255,255,255,.82)}
 .hero-content{position:relative;text-align:center;padding:0 1.5rem;color:#fff;max-width:780px}
 .hero-label{font-family:var(--font-sans);font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:1.2rem}
-.hero-title{font-family:var(--font-serif);font-size:clamp(2.4rem,6vw,5rem);font-weight:400;line-height:1.08;color:#fff;margin-bottom:1.4rem}
+.hero-title{font-family:var(--font-serif);font-size:clamp(1.85rem,4.2vw,3.35rem);font-weight:400;line-height:1.18;color:#fff;margin-bottom:1.2rem}
 .hero-title em{font-style:italic}
-.hero-sub{font-size:1.1rem;color:rgba(255,255,255,.85);max-width:540px;margin:0 auto 2.4rem;line-height:1.65}
-.hero-btn{display:inline-block;font-family:var(--font-sans);font-size:.9rem;font-weight:600;background:#fff;color:var(--ink);padding:1rem 2.6rem;border-radius:2px;transition:background .25s}
+.hero-sub{font-size:1.05rem;color:rgba(255,255,255,.88);max-width:680px;margin:0 auto 1.6rem;line-height:1.65}
+.hero-sub a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.75rem 1rem;justify-content:center}
+.hero-btn{display:inline-block;font-family:var(--font-sans);font-size:.9rem;font-weight:600;background:#fff;color:var(--ink);padding:1rem 1.6rem;border-radius:2px;transition:background .25s}
 .hero-btn:hover{background:var(--cream)}
+.hero-btn-secondary{display:inline-block;font-family:var(--font-sans);font-size:.9rem;font-weight:600;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.88);padding:.95rem 1.4rem;border-radius:2px;transition:background .25s}
+.hero-btn-secondary:hover{background:rgba(255,255,255,.14)}
 .hero-scroll{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.4rem;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6)}
 .hero-scroll span{display:block;width:1px;height:36px;background:rgba(255,255,255,.5);margin:0 auto}
 
@@ -99,6 +103,8 @@ nav.scrolled .lang-btn.is-on{border-color:var(--gold);color:var(--gold);backgrou
 .trust-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:3.5rem;flex-wrap:wrap}
 .trust-item{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--mid)}
 .trust-item strong{color:var(--ink);font-weight:600}
+.trust-line{font-size:.95rem;color:var(--ink);text-align:center;line-height:1.55;max-width:920px}
+.trust-line a{color:var(--gold);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 
 /* ─── SECTIONS ─── */
 section{padding:6rem 3rem}
@@ -259,7 +265,15 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
 .hero-title em,.section-title em{font-style:normal}
 .section-title{line-height:1.35;font-weight:500;max-width:14em}
 .step-title,.form-title{font-weight:600}
-#eq-banner{padding:2rem 1.25rem 0}#eq-banner .eq-in{max-width:1100px;margin:0 auto;background:var(--gold-bg);border:1px solid var(--gold);border-radius:4px;padding:1.5rem 1.75rem;display:flex;align-items:center;justify-content:space-between;gap:1.25rem;flex-wrap:wrap}#eq-banner h2{font-family:var(--font-serif);font-size:1.45rem;margin:0 0 .3rem;color:var(--ink)}#eq-banner p{margin:0;color:var(--ink2,#444);font-size:.95rem}#eq-banner .eq-btn{display:inline-block;background:var(--gold);color:#fff;padding:.8rem 1.5rem;border-radius:2px;font-weight:600;font-size:.9rem;letter-spacing:.03em;text-decoration:none;white-space:nowrap}#eq-banner .eq-btn:hover{opacity:.9}@media(max-width:640px){#eq-banner .eq-in{flex-direction:column;align-items:flex-start;padding:1.25rem}#eq-banner .eq-btn{width:100%;text-align:center;box-sizing:border-box}}
+#eq-banner{padding:2rem 1.25rem 0}#eq-banner .eq-in{max-width:1100px;margin:0 auto;background:var(--gold-bg);border:1px solid var(--gold);border-radius:4px;padding:1.5rem 1.75rem;display:flex;align-items:center;justify-content:space-between;gap:1.25rem;flex-wrap:wrap}#eq-banner h2{font-family:var(--font-serif);font-size:1.45rem;margin:0 0 .3rem;color:var(--ink)}#eq-banner p{margin:0;color:var(--ink2,#444);font-size:.95rem}#eq-banner .eq-btn{display:inline-block;background:var(--gold);color:#fff;padding:.8rem 1.5rem;border-radius:2px;font-weight:600;font-size:.9rem;letter-spacing:.03em;text-decoration:none;text-align:center;line-height:1.35}#eq-banner .eq-btn:hover{opacity:.9}#eq-banner .eq-actions{display:flex;gap:.6rem;flex-wrap:wrap}#eq-banner .eq-btn-wa{background:transparent;color:var(--ink);border:1.5px solid var(--gold)}#eq-banner .eq-btn-wa:hover{background:var(--gold);color:#fff;opacity:1}@media(max-width:640px){#eq-banner .eq-in{flex-direction:column;align-items:flex-start;padding:1.25rem}#eq-banner .eq-actions{width:100%;flex-direction:column}#eq-banner .eq-btn{width:100%;text-align:center;box-sizing:border-box}}
+#proof{background:var(--white);padding:2.6rem 1.5rem 2.8rem;border-bottom:1px solid var(--border)}
+#proof .container{max-width:1100px}
+#proof .section-title{max-width:none}
+.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}
+.proof-card{background:var(--cream);border:1px solid var(--border);padding:1.25rem 1.15rem}
+.proof-quote{font-family:var(--font-serif);font-style:italic;font-size:1.02rem;line-height:1.55;color:var(--ink)}
+.proof-who{margin-top:.85rem;font-size:.82rem;font-weight:600;color:var(--gold)}
+@media(max-width:800px){.proof-grid{grid-template-columns:1fr}.hero-ctas{flex-direction:column;align-items:stretch}.hero-btn,.hero-btn-secondary{text-align:center;width:100%}}
 </style>
 </head>
 <body>
@@ -275,7 +289,6 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
     <li><a href="#testimonials">旅した人の言葉</a></li>
     <li><a href="/blog/">Blog</a></li>
     <li><a href="/gear/">旅の装備</a></li>
-    <li><a href="/express-quote/">Express Quote</a></li>
   </ul>
   <div style="display:flex;align-items:center;gap:.5rem">
     <div class="lang-switch" role="navigation" aria-label="Language">
@@ -284,7 +297,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
       <a class="lang-btn" href="/zh/" hreflang="zh-Hans" lang="zh-Hans">ZH</a>
       <a class="lang-btn is-on" href="/ja/" hreflang="ja" lang="ja" aria-current="page">JA</a>
     </div>
-    <a href="#contact" class="nav-cta">計画を始める</a>
+    <a href="#contact" class="nav-cta">オーダーメイドの見積もりを受け取る</a>
   </div>
 </nav>
 
@@ -293,9 +306,12 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <p class="hero-label">プライベートな旅 · ペルー</p>
-    <h1 class="hero-title">プライベートなペルーを、<br><em>あなたのためだけに</em></h1>
-    <p class="hero-sub">すべてがプライベートで、オーダーメイドのペルーの旅。Francisco Arriz Barrantes がリマで組み立てます。ペルーの観光に二十二年。APOTUR会員、番号 AP030-11。マチュピチュ、聖なる谷、リマ、チチカカ湖。</p>
-    <a href="#contact" class="hero-btn">計画を始める</a>
+    <h1 class="hero-title">創業者が、<em>あなたに合わせて設計するプライベートなペルー</em></h1>
+    <p class="hero-sub">ペルー全土の100%プライベートなオーダーメイドの旅。TravizPeru創業者 <a href="/ja/about/">Francisco Arriz</a> が設計します。ペルー観光22年 · APOTUR会員 AP030-11。</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="hero-btn">オーダーメイドの見積もりを受け取る</a>
+      <a class="hero-btn-secondary" href="https://wa.me/51982521128?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Francisco%E3%80%82%E3%83%9A%E3%83%AB%E3%83%BC%E3%81%AE%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%81%AA%E6%97%85%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%81%E3%83%93%E3%83%87%E3%82%AA%E9%80%9A%E8%A9%B1%E3%82%92%E4%BA%88%E7%B4%84%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82">Franciscoとビデオ通話を予約する</a>
+    </div>
     <p style="margin-top:1.1rem;font-size:.82rem;letter-spacing:.06em"><a href="/ja/christmas-new-year-machu-picchu/" style="color:rgba(255,255,255,.85);border-bottom:1px solid rgba(255,255,255,.4)">マチュピチュで過ごすクリスマスと年末年始 &rarr;</a></p>
   </div>
   <div class="hero-scroll">
@@ -307,14 +323,36 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
 
 <div id="trust">
   <div class="trust-inner">
-    <div class="trust-item"><strong>100% プライベート</strong><span>オーダーメイド</span></div>
-    <div class="trust-item"><strong>22+</strong><span>年の経験</span></div>
-    <div class="trust-item"><strong>APOTUR</strong><span>会員 · AP030-11</span></div>
+    <p class="trust-line">22年 · APOTUR会員 AP030-11 · 100%プライベート＆オーダーメイド · <a href="https://wa.me/51982521128?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Francisco%E3%80%82%E3%83%9A%E3%83%AB%E3%83%BC%E3%81%AE%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%81%AA%E6%97%85%E3%81%AE%E8%A6%8B%E7%A9%8D%E3%82%82%E3%82%8A%E3%82%92%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99%E3%80%82%E6%97%A5%E7%A8%8B%E3%81%AF%EF%BC%9A">WhatsAppでFranciscoと直接話す</a></p>
   </div>
 </div>
 
-<!-- EXPRESS QUOTE BANNER -->
-<section id="eq-banner"><div class="eq-in"><div><h2>Express Quote — Get an instant price</h2><p>Choose program, hotel category and number of travelers and see your final price instantly. 100% private.</p></div><a class="eq-btn" href="/express-quote/">Get my price</a></div></section>
+<section id="proof">
+  <div class="container">
+    <p class="section-label">旅人</p>
+    <h2 class="section-title">旅人が Francisco について語ること</h2>
+    <div class="proof-grid">
+      <blockquote class="proof-card">
+        <p class="proof-quote">“Francisco made every moment absolutely magical. What an incredible experience.”</p>
+        <p class="proof-who">Melissa Jones Hurley · United States</p>
+      </blockquote>
+      <blockquote class="proof-card">
+        <p class="proof-quote">“Francisco you were the BEST! The personalized service is worth every penny.”</p>
+        <p class="proof-who">Floyd &amp; Nina Barela · United States</p>
+      </blockquote>
+      <blockquote class="proof-card">
+        <p class="proof-quote">“Impeccable attention and deep knowledge. Without a doubt the best way to discover Peru.”</p>
+        <p class="proof-who">Marco R. · Italy</p>
+      </blockquote>
+    </div>
+    <a href="https://www.facebook.com/people/Travizperu/61589856420423/?sk=reviews" target="_blank" rel="noopener" class="fb-more">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      <span>Facebookですべての感想を見る</span>
+    </a>
+  </div>
+</section>
+
+<section id="eq-banner"><div class="eq-in"><div><h2>オーダーメイドの見積もりを受け取る</h2><p>行程、ホテルの等級、人数を選んでください。100%プライベート。創業者 Francisco Arriz が設計します。</p></div><div class="eq-actions"><a class="eq-btn" href="/express-quote/">オーダーメイドの見積もりを受け取る</a><a class="eq-btn eq-btn-wa" href="https://wa.me/51982521128?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Francisco%E3%80%82%E3%83%9A%E3%83%AB%E3%83%BC%E3%81%AE%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%81%AA%E6%97%85%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%81%E3%83%93%E3%83%87%E3%82%AA%E9%80%9A%E8%A9%B1%E3%82%92%E4%BA%88%E7%B4%84%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82">Franciscoとビデオ通話を予約する</a></div></div></section>
 
 <section id="destinations">
   <div class="container">
@@ -361,7 +399,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
         <img class="dest-img" src="/images/amazon-card.webp?v=20261012" width="800" height="534" alt="ペルー、アマゾンのタンボパタ国立保護区。土をなめる場所のベニコンゴウインコ。" loading="lazy" decoding="async">
         <div class="dest-info">
           <p style="font-family:var(--font-serif);font-size:1.05rem;color:#fff;margin-bottom:.4rem">アマゾン、アレキパ、コルカ峡谷、そしてその先</p>
-          <a href="#contact" style="font-size:.82rem;font-weight:600;color:var(--gold);text-decoration:underline;text-underline-offset:3px">道筋について尋ねる</a>
+          <a href="#contact" style="font-size:.82rem;font-weight:600;color:var(--gold);text-decoration:underline;text-underline-offset:3px">オーダーメイドの見積もりを受け取る</a>
           <span class="card-credit">The Next Gen Scientist, CC BY 2.0</span>
         </div>
       </div>
@@ -413,7 +451,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
           <li>五つ星のホテル</li>
           <li>行程を組む Francisco 本人が、WhatsApp で直接対応します</li>
         </ul>
-        <a href="#contact" class="exp-link">行程を頼む</a>
+        <a href="#contact" class="exp-link">オーダーメイドの見積もりを受け取る</a>
       </div>
       <div class="exp-card highlight">
         <div class="exp-photo-wrap">
@@ -428,7 +466,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
           <li>全行程、五つ星のホテル</li>
           <li>国内線を含む</li>
         </ul>
-        <a href="#contact" class="exp-link">行程を頼む</a>
+        <a href="#contact" class="exp-link">オーダーメイドの見積もりを受け取る</a>
       </div>
       <div class="exp-card">
         <div class="exp-photo-wrap">
@@ -444,7 +482,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
           <li>行程を組む Francisco 本人が、WhatsApp で直接対応します</li>
           <li>100% オーダーメイド</li>
         </ul>
-        <a href="#contact" class="exp-link">行程を頼む</a>
+        <a href="#contact" class="exp-link">オーダーメイドの見積もりを受け取る</a>
       </div>
     </div>
   </div>
@@ -464,11 +502,6 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
           </div>
           <div class="testi-item">
             <p class="quote-mark">"</p>
-            <p class="testi-quote">An awesome guide. I hope we run into each other again some day on a Peru trip!</p>
-            <p class="testi-author">Scott Saks <span class="testi-country">· United States</span></p>
-          </div>
-          <div class="testi-item">
-            <p class="quote-mark">"</p>
             <p class="testi-quote">Francisco you were the BEST! The personalized service is worth every penny.</p>
             <p class="testi-author">Floyd &amp; Nina Barela <span class="testi-country">· United States</span></p>
           </div>
@@ -482,7 +515,6 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
           <button class="dot active" onclick="goT(0)"></button>
           <button class="dot" onclick="goT(1)"></button>
           <button class="dot" onclick="goT(2)"></button>
-          <button class="dot" onclick="goT(3)"></button>
         </div>
       </div>
       <div class="testi-right">
@@ -494,7 +526,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
           <p class="review-text">"Impeccable attention and deep knowledge. Without a doubt the best way to discover Peru."</p>
           <p class="review-name">Marco R. · Italy</p>
         </div>
-        <a href="https://www.facebook.com/share/18gXzzizA2/" target="_blank" rel="noopener" class="fb-more">
+        <a href="https://www.facebook.com/people/Travizperu/61589856420423/?sk=reviews" target="_blank" rel="noopener" class="fb-more">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
           <span>Facebookでもっと読む</span>
         </a>
@@ -524,13 +556,13 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
             <p class="cinfo-val">リマ、ペルー</p>
           </div>
         </div>
-        <a href="https://wa.me/51982521128" class="wa-btn">
+        <a href="https://wa.me/51982521128?text=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF%E3%80%81Francisco%E3%80%82%E3%83%9A%E3%83%AB%E3%83%BC%E3%81%AE%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%81%AA%E6%97%85%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%80%81%E3%83%93%E3%83%87%E3%82%AA%E9%80%9A%E8%A9%B1%E3%82%92%E4%BA%88%E7%B4%84%E3%81%97%E3%81%9F%E3%81%84%E3%81%A7%E3%81%99%E3%80%82" class="wa-btn">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          <span>WhatsAppで話す</span>
+          <span>Franciscoとビデオ通話を予約する</span>
         </a>
       </div>
       <div class="contact-form">
-        <h3 class="form-title">行程の案を頼む</h3>
+        <h3 class="form-title">オーダーメイドの見積もりを受け取る</h3>
         <div class="form-grid">
           <div class="field"><label for="fp-name">お名前</label><input type="text" id="fp-name" placeholder="お名前"></div>
           <div class="field"><label for="fp-email">Email</label><input type="email" id="fp-email" placeholder="your@email.com"></div>
@@ -577,7 +609,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
       <p class="footer-desc">ペルーの、プライベートでオーダーメイドの旅。APOTUR会員、番号 AP030-11。</p>
       <p class="apotur"><strong>APOTUR</strong><span>会員 · AP030-11</span></p>
       <div class="socials">
-        <a href="https://www.facebook.com/share/18gXzzizA2/" class="social-ico" target="_blank" rel="noopener" aria-label="Facebook">
+        <a href="https://www.facebook.com/people/Travizperu/61589856420423/" class="social-ico" target="_blank" rel="noopener" aria-label="Facebook">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
         </a>
         <a href="https://www.instagram.com/travizperu/" class="social-ico" target="_blank" rel="noopener" aria-label="Instagram">
@@ -614,6 +646,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
     <div>
       <p class="footer-col-title">連絡</p>
       <ul class="footer-links">
+        <li><a href="/express-quote/">オーダーメイドの見積もりを受け取る</a></li>
         <li><a href="https://wa.me/51982521128">WhatsApp：+51 982 521 128</a></li>
         <li><a href="mailto:travizperu@gmail.com">travizperu@gmail.com</a></li>
         <li><a href="https://travizperu.com/ja/">travizperu.com</a></li>
