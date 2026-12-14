@@ -25,6 +25,7 @@ None of these pictures is presented as a TravizPeru client or as a member of the
 | `images/rio.webp` | Corcovado and Christ the Redeemer above the city and bay, Rio de Janeiro | Wilfredor | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_skyline_and_Sugarloaf_Mountain_at_sunset,_Brazil_3.jpg) |
 | `images/francisco.webp` | Francisco Arriz Barrantes, founder | Francisco Arriz Barrantes | Used with his permission. About page only. | TravizPeru |
 | `images/costa-rica.webp` | Beach in Manuel Antonio National Park, Costa Rica | Bernard Gagnon | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Parque_Nacional_Manuel_Antonio_02.jpg) |
+| `images/egypt.webp` | The pyramids at Giza, near Cairo. Resized. | Ricardo Liberato | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg) |
 | `blog/machu-picchu-tickets-new-system-2026/machu-picchu-morning.webp` | Machu Picchu, early morning, 2007 | Pedro Szekely | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru.jpg) |
 | `blog/machu-picchu-tickets-new-system-2026/machu-picchu-fog.webp` | Machu Picchu in fog, 2006 | Rom | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foggy_machu_picchu.jpg) |
 
