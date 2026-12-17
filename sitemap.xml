@@ -815,4 +815,10 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/viajes-de-incentivo-peru/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/incentive-travel-peru/"/>
   </url>
+  <url>
+    <loc>https://travizperu.com/machu-picchu-2027-guide/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
