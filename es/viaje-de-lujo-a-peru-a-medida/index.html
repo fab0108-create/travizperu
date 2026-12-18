@@ -200,6 +200,15 @@ footer a { color: var(--gold); text-decoration: none; }
 .promo-kicker { font-family: var(--font-ui); font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 0.25rem; }
 .promo-title { font-family: var(--font-display); font-size: 1.25rem; color: var(--white); display: block; line-height: 1.3; }
 .promo-meta { font-family: var(--font-body); font-size: 1.05rem; color: rgba(250,248,244,0.88); display: block; margin-top: 0.15rem; }
+.range-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0.2rem 0 0.8rem; }
+.range-table { width: 100%; border-collapse: collapse; min-width: 520px; }
+.range-table th, .range-table td { text-align: left; padding: 0.85rem 0.75rem; border-bottom: 1px solid rgba(201,168,76,0.28); vertical-align: top; }
+.range-table thead th { font-family: var(--font-ui); font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); font-weight: 500; }
+.range-table tbody th { font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; color: var(--white); }
+.range-days { display: block; margin-top: 0.2rem; font-family: var(--font-ui); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); font-weight: 400; }
+.range-table td { font-size: 1.15rem; color: rgba(250,248,244,0.92); white-space: nowrap; }
+.price-note { font-family: var(--font-ui); font-size: 0.82rem; line-height: 1.55; color: var(--gray); margin: 0.3rem 0 1.3rem; }
+.range-actions { justify-content: flex-start; margin-bottom: 0.4rem; }
 @media (max-width: 700px) {
   nav { padding: 1rem 1.5rem; }
   .hero-img { padding: 2rem 1.5rem; }
@@ -208,6 +217,15 @@ footer a { color: var(--gold); text-decoration: none; }
   .btn-primary, .whatsapp-btn { width: 100%; text-align: center; justify-content: center; }
   footer { padding: 2rem 1.3rem; }
   .promo-banner { padding: 0.9rem 1.3rem; }
+  .range-scroll { overflow: visible; }
+  .range-table { min-width: 0; }
+  .range-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .range-table, .range-table tbody, .range-table tr, .range-table th, .range-table td { display: block; width: 100%; }
+  .range-table tr { border: 1px solid rgba(201,168,76,0.28); margin-bottom: 0.75rem; padding: 0.35rem 0; }
+  .range-table td { white-space: normal; border-bottom: 0; padding: 0.25rem 0.9rem 0.7rem; }
+  .range-table td::before { content: attr(data-label); display: block; font-family: var(--font-ui); font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.15rem; }
+  .range-actions { flex-direction: column; }
+  .range-actions .btn-primary, .range-actions .whatsapp-btn { width: 100%; }
 }
 
 </style>
@@ -256,7 +274,39 @@ footer a { color: var(--gold); text-decoration: none; }
 <li><strong>Machu Picchu va en la propuesta.</strong> Solicitamos las entradas apenas confirman, sujeto a disponibilidad, por los canales oficiales. El tren entra en el mismo plan.</li>
 <li><strong>Pueden ubicarme</strong> mientras están en el país. Si un tren se mueve o un día de museo debería ser un día lento, lo cambiamos.</li>
 </ul>
-<p>No publico una tarifa. La cotización sigue a las noches, los vuelos y los trenes. La envío lo antes posible si la consulta es concreta.</p>
+<p>Los rangos de abajo son orientativos, solo tierra. La propuesta final sigue a sus fechas, y la envío lo antes posible si la consulta es concreta.</p>
+
+<h2>Rangos orientativos de referencia (solo tierra)</h2>
+<p>Tres programas privados de referencia. La propuesta final sigue a sus fechas.</p>
+<div class="range-scroll">
+<table class="range-table">
+<thead>
+<tr><th scope="col">Programa</th><th scope="col">3★</th><th scope="col">4★</th></tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Machu Picchu exprés<span class="range-days">4 días</span></th>
+<td data-label="3★">desde US$909</td>
+<td data-label="4★">desde US$1,589</td>
+</tr>
+<tr>
+<th scope="row">Perú esencial<span class="range-days">7 días</span></th>
+<td data-label="3★">desde US$1,179</td>
+<td data-label="4★">desde US$1,889</td>
+</tr>
+<tr>
+<th scope="row">Perú clásico<span class="range-days">10 días</span></th>
+<td data-label="3★">desde US$1,919</td>
+<td data-label="4★">desde US$2,729</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="price-note">Orientativo por persona en base doble, hoteles 3★/4★ solo tierra, sujeto a fechas y disponibilidad, sin vuelos internacionales.</p>
+<div class="btn-row range-actions">
+<a href="/express-quote/" class="btn-primary">Cotizar mi viaje</a>
+<a href="https://wa.me/51982521128?text=Hola%20Francisco%2C%20quisiera%20agendar%20una%20videollamada%20sobre%20un%20viaje%20privado%20a%20Per%C3%BA." class="whatsapp-btn">Agendar una videollamada con Francisco</a>
+</div>
 
 <h2>Tres puntos de partida</h2>
 <p>Están en la página principal como puntos de partida, no como catálogo. En todos, la cotización sigue a las fechas.</p>
