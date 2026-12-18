@@ -184,6 +184,35 @@ section{padding:6rem 3rem}
 .exp-link:hover{color:var(--gold)}
 .exp-card.highlight .exp-link{color:#fff}
 
+/* ─── INDICATIVE RANGES ─── */
+#ranges{background:var(--gold-bg);border-top:1px solid rgba(139,105,20,.15);border-bottom:1px solid rgba(139,105,20,.15)}
+#ranges .section-title,#ranges .section-lead{max-width:760px}
+.range-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:2rem}
+.range-table{width:100%;border-collapse:collapse;background:var(--white);min-width:560px}
+.range-table th,.range-table td{text-align:left;padding:.95rem 1.05rem;border-bottom:1px solid var(--border);vertical-align:top}
+.range-table thead th{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.range-table tbody th{font-family:var(--font-serif);font-size:1.05rem;font-weight:400;color:var(--ink)}
+.range-days{display:block;margin-top:.2rem;font-family:var(--font-sans);font-size:.82rem;color:var(--mid)}
+.range-table td{font-family:var(--font-serif);font-size:1.2rem;color:var(--ink);white-space:nowrap}
+.range-table td span{font-family:var(--font-sans);font-size:.78rem;letter-spacing:.04em;color:var(--mid);margin-right:.25rem}
+.range-note{margin-top:1rem;max-width:760px;font-size:.92rem;line-height:1.6;color:var(--ink2)}
+.range-ctas{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.35rem}
+.range-btn{display:inline-block;font-size:.9rem;font-weight:600;background:var(--ink);color:#fff;padding:.95rem 1.3rem;border-radius:2px;text-align:center;line-height:1.35}
+.range-btn:hover{background:var(--gold)}
+.range-btn-wa{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.range-btn-wa:hover{background:var(--ink);color:#fff}
+@media(max-width:700px){
+  .range-scroll{overflow:visible}
+  .range-table{min-width:0}
+  .range-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .range-table,.range-table tbody,.range-table tr,.range-table th,.range-table td{display:block;width:100%}
+  .range-table tr{background:var(--white);border:1px solid var(--border);margin-bottom:.75rem}
+  .range-table td{white-space:normal;border-bottom:0;padding:.35rem 1rem .7rem}
+  .range-table td::before{content:attr(data-label);display:block;font-family:var(--font-sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:.15rem}
+  .range-ctas{flex-direction:column}
+  .range-btn{width:100%}
+}
+
 .footer-col-title.footer-beyond{text-transform:none;letter-spacing:.01em;line-height:1.45;font-weight:600}
 .footer-beyond a{color:rgba(255,255,255,.72);font-size:.9rem}
 .footer-beyond a:hover{color:#fff}
@@ -509,6 +538,48 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
         <a href="/tours/grand-expedition/" class="exp-link" data-en="See the itinerary" data-es="Ver el itinerario">See the itinerary →</a><br>
         <a href="#contact" class="exp-link" data-en="Get my tailor-made quote" data-es="Cotizar mi viaje">Get my tailor-made quote</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDICATIVE RANGES -->
+<section id="ranges">
+  <div class="container">
+    <p class="section-label" data-en="Land-only" data-es="Solo tierra">Land-only</p>
+    <h2 class="section-title" data-en="Indicative Private Trip Ranges (Land-Only)" data-es="Rangos orientativos de referencia (solo tierra)">Indicative Private Trip Ranges (Land-Only)</h2>
+    <p class="section-lead" data-en="Three flagship private programs. The final proposal follows your dates." data-es="Tres programas privados de referencia. La propuesta final sigue a tus fechas.">Three flagship private programs. The final proposal follows your dates.</p>
+    <div class="range-scroll">
+      <table class="range-table">
+        <thead>
+          <tr>
+            <th scope="col" data-en="Program" data-es="Programa">Program</th>
+            <th scope="col">3★</th>
+            <th scope="col">4★</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row" data-en="Machu Picchu Express &lt;span class=&quot;range-days&quot;&gt;4 days&lt;/span&gt;" data-es="Machu Picchu exprés &lt;span class=&quot;range-days&quot;&gt;4 días&lt;/span&gt;">Machu Picchu Express <span class="range-days">4 days</span></th>
+            <td data-label="3★"><span data-en="from" data-es="desde">from</span> US$909</td>
+            <td data-label="4★"><span data-en="from" data-es="desde">from</span> US$1,589</td>
+          </tr>
+          <tr>
+            <th scope="row" data-en="Essential Peru &lt;span class=&quot;range-days&quot;&gt;7 days&lt;/span&gt;" data-es="Perú esencial &lt;span class=&quot;range-days&quot;&gt;7 días&lt;/span&gt;">Essential Peru <span class="range-days">7 days</span></th>
+            <td data-label="3★"><span data-en="from" data-es="desde">from</span> US$1,179</td>
+            <td data-label="4★"><span data-en="from" data-es="desde">from</span> US$1,889</td>
+          </tr>
+          <tr>
+            <th scope="row" data-en="Classic Peru &lt;span class=&quot;range-days&quot;&gt;10 days&lt;/span&gt;" data-es="Perú clásico &lt;span class=&quot;range-days&quot;&gt;10 días&lt;/span&gt;">Classic Peru <span class="range-days">10 days</span></th>
+            <td data-label="3★"><span data-en="from" data-es="desde">from</span> US$1,919</td>
+            <td data-label="4★"><span data-en="from" data-es="desde">from</span> US$2,729</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="range-note" data-en="Indicative per person in double occupancy, 3★/4★ hotels, land-only, subject to dates and availability, excluding international flights." data-es="Orientativo por persona en base doble, hoteles 3★/4★ solo tierra, sujeto a fechas y disponibilidad, sin vuelos internacionales.">Indicative per person in double occupancy, 3★/4★ hotels, land-only, subject to dates and availability, excluding international flights.</p>
+    <div class="range-ctas">
+      <a class="range-btn" href="/express-quote/" data-en="Get my tailor-made quote" data-es="Cotizar mi viaje">Get my tailor-made quote</a>
+      <a class="range-btn range-btn-wa" href="https://wa.me/51982521128?text=Hi%20Francisco%2C%20I%27d%20like%20to%20book%20a%20video%20call%20about%20a%20private%20trip%20to%20Peru." data-href-en="https://wa.me/51982521128?text=Hi%20Francisco%2C%20I%27d%20like%20to%20book%20a%20video%20call%20about%20a%20private%20trip%20to%20Peru." data-href-es="https://wa.me/51982521128?text=Hola%20Francisco%2C%20quisiera%20agendar%20una%20videollamada%20sobre%20un%20viaje%20privado%20a%20Per%C3%BA." data-en="Book a video call with Francisco" data-es="Agendar una videollamada con Francisco">Book a video call with Francisco</a>
     </div>
   </div>
 </section>
