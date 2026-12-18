@@ -8,6 +8,7 @@
 <meta name="description" content="Tailor-made private Peru tours by an APOTUR member expert with 22+ years of experience: Machu Picchu, the Sacred Valley, Lima and Lake Titicaca, arranged.">
 <link rel="canonical" href="https://travizperu.com/">
 <link rel="alternate" hreflang="en" href="https://travizperu.com/">
+<link rel="alternate" hreflang="es" href="https://travizperu.com/es/">
 <link rel="alternate" hreflang="zh-Hans" href="https://travizperu.com/zh/">
 <link rel="alternate" hreflang="ja" href="https://travizperu.com/ja/">
 <link rel="alternate" hreflang="x-default" href="https://travizperu.com/">
@@ -19,6 +20,7 @@
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="1067">
 <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_PE">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
@@ -338,7 +340,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
   <div style="display:flex;align-items:center;gap:.5rem">
     <div class="lang-switch" role="navigation" aria-label="Language">
       <button type="button" class="lang-btn is-on" id="langEn" onclick="setLang('en')" aria-pressed="true">EN</button>
-      <button type="button" class="lang-btn" id="langEs" onclick="setLang('es')" aria-pressed="false">ES</button>
+      <a class="lang-btn" id="langEs" href="/es/" hreflang="es" lang="es">ES</a>
       <a class="lang-btn" href="/zh/" hreflang="zh-Hans" lang="zh-Hans">ZH</a>
       <a class="lang-btn" href="/ja/" hreflang="ja" lang="ja">JA</a>
     </div>
@@ -735,7 +737,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
         <li><a href="/tailor-made-peru-itinerary-10-days/" data-en="10-day itinerary" data-es="Itinerario de 10 días">10-day itinerary</a></li>
         <li><a href="/peru-honeymoon/" data-en="Honeymoon" data-es="Luna de miel">Honeymoon</a></li>
         <li><a href="/peru-family-private-tour/" data-en="Family tour" data-es="Viaje en familia">Family tour</a></li>
-        <li><a href="/es/viaje-de-lujo-a-peru-a-medida/">Español</a></li>
+        <li><a href="/es/" hreflang="es">Español</a></li>
         <li><a href="/zh/" hreflang="zh-Hans">中文</a></li>
         <li><a href="/ja/" hreflang="ja">日本語</a></li>
       </ul>
@@ -846,7 +848,7 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
       ? 'Private Peru, <em>designed around you by its founder</em>'
       : 'Un viaje privado a Perú, <em>diseñado a medida por su fundador</em>';
   }
-  if (new URLSearchParams(location.search).get('lang') === 'es') setLang('es');
+  if (new URLSearchParams(location.search).get('lang') === 'es') location.replace('/es/');
 </script>
 </body>
 </html>
