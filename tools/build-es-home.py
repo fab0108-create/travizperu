@@ -111,11 +111,19 @@ for en, es in {
 }.items():
     doc = doc.replace(en, es)
 
+# Hero title: its Spanish version lives in the setLang() script
+hero_es = re.search(r"\.hero-title'\)\.innerHTML = lang === 'en'\s*\?\s*'[^']*'\s*:\s*'([^']*)'", src)
+if not hero_es:
+    raise SystemExit("Spanish hero title not found in index.html")
+doc = re.sub(r'(<h1 class="hero-title">).*?(</h1>)', lambda m: m.group(1) + hero_es.group(1) + m.group(2), doc, count=1)
+
 # Visible text that has no data-es in the English page
 for en, es in {
-    '<h1 class="hero-title">Private Peru,<br><em>Made Entirely Yours</em></h1>':
-        '<h1 class="hero-title">Perú privado,<br><em>hecho a tu medida</em></h1>',
-    'Christmas &amp; New Year at Machu Picchu &rarr;': 'Navidad y Año Nuevo en Machu Picchu &rarr;',
+    'Christmas &amp; New Year at Machu Picchu &rarr;</a></p>':
+        'Navidad y Año Nuevo en Machu Picchu &rarr;</a></p>\n'
+        '    <p style="margin-top:.6rem;font-size:.82rem;letter-spacing:.04em"><a href="/es/promo-cusco-machu-picchu-febrero-2027/" '
+        'style="color:#fff;border-bottom:1px solid rgba(255,255,255,.6)"><strong>Promo para peruanos:</strong> '
+        'Cusco y Machu Picchu, 15–18 feb 2027, S/ 1,899 &rarr;</a></p>',
     '<span>Member · AP030-11</span>': '<span>Miembro · AP030-11</span>',
     '<h3 class="dest-name">Sacred Valley</h3>': '<h3 class="dest-name">Valle Sagrado</h3>',
     '<h3 class="dest-name">Lake Titicaca</h3>': '<h3 class="dest-name">Lago Titicaca</h3>',

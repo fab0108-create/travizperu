@@ -63,12 +63,19 @@ nav { display: flex; align-items: center; justify-content: space-between; paddin
 .foot-links a { color: var(--gold); text-decoration: none; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; }
 footer { border-top: 1px solid rgba(201,168,76,0.1); padding: 2.5rem 4rem; text-align: center; font-family: var(--font-ui); font-size: 0.7rem; letter-spacing: 0.1em; color: rgba(136,136,128,0.5); }
 footer a { color: var(--gold); text-decoration: none; }
+.promo-banner { display: block; padding: 1rem 4rem; background: var(--dark2); border-bottom: 1px solid rgba(201,168,76,0.4); text-decoration: none; }
+.promo-banner:hover { background: rgba(201,168,76,0.08); }
+.promo-kicker { font-family: var(--font-ui); font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); display: block; margin-bottom: 0.25rem; }
+.promo-title { font-family: var(--font-display); font-size: 1.25rem; color: var(--white); display: block; line-height: 1.3; }
+.promo-meta { font-family: var(--font-body); font-size: 1.05rem; color: rgba(250,248,244,0.88); display: block; margin-top: 0.15rem; }
 
 @media (max-width: 700px) {
-  nav { padding: 1rem 1.5rem; }
+  nav { padding: 1rem 1.5rem; flex-wrap: wrap; row-gap: 0.7rem; }
+  nav span { flex-wrap: wrap; }
   .hero { padding: 2rem 1.5rem; }
   .photo-credit { padding-left: 1.5rem; padding-right: 1.5rem; }
   .post-list { padding: 1rem 1.5rem 4rem; }
+  .promo-banner { padding: 0.9rem 1.3rem; }
 }
 </style>
 <script type="application/ld+json">
@@ -84,6 +91,46 @@ footer a { color: var(--gold); text-decoration: none; }
     "email": "travizperu@gmail.com"
   },
   "blogPost": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Villa en Costa Rica para grupos: familias, bodas y retiros en Manuel Antonio",
+      "url": "https://travizperu.com/es/blog/villa-en-costa-rica-para-grupos/"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "¿Huayna Picchu o la Montaña Machu Picchu? Qué caminata elegir (2026–2027)",
+      "url": "https://travizperu.com/es/blog/huayna-picchu-o-montana-machu-picchu/"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "¿Cusco o el Valle Sagrado primero? Cómo ordenar su viaje por la altura",
+      "url": "https://travizperu.com/es/blog/valle-sagrado-o-cusco-primero/"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Machu Picchu en 2027: cómo planificar y cuándo reservar",
+      "url": "https://travizperu.com/es/blog/machu-picchu-en-2027/"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "¿Es Perú bueno para una luna de miel?",
+      "url": "https://travizperu.com/es/blog/es-peru-bueno-para-luna-de-miel/"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Perú y Argentina en un solo viaje",
+      "url": "https://travizperu.com/es/blog/peru-y-argentina-itinerario/"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Perú y Galápagos en un solo viaje: cómo combinarlos",
+      "url": "https://travizperu.com/es/blog/peru-y-galapagos-itinerario/"
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Machu Picchu en diciembre y enero: ¿vale la pena en temporada de lluvias?",
+      "url": "https://travizperu.com/es/blog/machu-picchu-diciembre-enero-temporada-de-lluvias/"
+    },
     {
       "@type": "BlogPosting",
       "headline": "Viajar a Cusco y Machu Picchu durante la visita del papa León XIV (11 al 16 de noviembre de 2026)",
@@ -127,6 +174,7 @@ footer a { color: var(--gold); text-decoration: none; }
   ]
 }
 </script>
+<script src="/assets/seasonal/christmas.js" defer></script>
 </head>
 <body>
 
@@ -134,6 +182,12 @@ footer a { color: var(--gold); text-decoration: none; }
 <a href="https://travizperu.com/" class="logo">Traviz<span>Peru</span></a>
 <span style="display:flex;gap:1.6rem;align-items:center"><a href="/blog/" class="back-link" hreflang="en" lang="en">English</a><a href="https://travizperu.com/" class="back-link">← Volver a TravizPeru</a></span>
 </nav>
+
+<a class="promo-banner" href="/es/promo-cusco-machu-picchu-febrero-2027/">
+<span class="promo-kicker">Promoción única · Exclusivo para peruanos</span>
+<span class="promo-title">Cusco y Machu Picchu, 15–18 de febrero de 2027</span>
+<span class="promo-meta">4 días / 3 noches · S/ 1,899 por adulto nacional (DNI) · Vuelos domésticos incluidos · Yape y Plin</span>
+</a>
 
 <div class="hero">
 <img class="hero-photo" src="/images/machu-picchu.webp?v=20261030" width="1600" height="1067" alt="Machu Picchu al amanecer: la ciudadela y el Huayna Picchu, sin gente a la vista." fetchpriority="high" decoding="async">
@@ -146,6 +200,12 @@ footer a { color: var(--gold); text-decoration: none; }
 <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru.jpg">Pedro Szekely</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Redimensionada para esta página.</p>
 
 <div class="post-list">
+<p class="list-label">Promoción</p>
+<a class="post-card" href="/es/promo-cusco-machu-picchu-febrero-2027/">
+<span class="post-tag">Exclusivo para peruanos · 15–18 de febrero de 2027</span>
+<p class="post-title">Cusco y Machu Picchu, promoción única</p>
+<p class="post-desc">4 días / 3 noches. S/ 1,899 por adulto nacional (DNI). Vuelos domésticos incluidos (Lima–Cusco–Lima, mochila 10 kg). Válida para comprar hasta fines de febrero 2027. Se aceptan Yape y Plin.</p>
+</a>
 <p class="list-label">Más allá del Perú</p>
 <a class="post-card" href="/es/mas-alla-de-peru/">
 <span class="post-tag">Destinos</span>
@@ -153,6 +213,46 @@ footer a { color: var(--gold); text-decoration: none; }
 <p class="post-desc">Viajes privados y a medida, solos o sumados antes o después del Perú. Sin salidas fijas.</p>
 </a>
 <p class="list-label">Guías</p>
+<a class="post-card" href="/es/blog/villa-en-costa-rica-para-grupos/">
+<span class="post-tag">Blog · 1 de diciembre de 2026</span>
+<p class="post-title">Villa en Costa Rica para grupos: familias, bodas y retiros en Manuel Antonio</p>
+<p class="post-desc">Villa Costa Vida en Manuel Antonio para grupos que salen del Perú. Familias, bodas, retiros y amigos: cupos, noches mínimas y extras a solicitud.</p>
+</a>
+<a class="post-card" href="/es/blog/huayna-picchu-o-montana-machu-picchu/">
+<span class="post-tag">Blog · 26 de noviembre de 2026</span>
+<p class="post-title">¿Huayna Picchu o la Montaña Machu Picchu? Qué caminata elegir (2026–2027)</p>
+<p class="post-desc">El Huayna Picchu es la cima más corta y empinada. La Montaña Machu Picchu es la caminata panorámica más larga. Cupos 2026, horarios 2027 y a quién le va cada una.</p>
+</a>
+<a class="post-card" href="/es/blog/valle-sagrado-o-cusco-primero/">
+<span class="post-tag">Blog · 25 de noviembre de 2026</span>
+<p class="post-title">¿Cusco o el Valle Sagrado primero? Cómo ordenar su viaje por la altura</p>
+<p class="post-desc">En la mayoría de viajes privados se duerme en el Valle Sagrado antes que en Cusco. Alturas con fuente, cuándo sí conviene Cusco primero y órdenes de noches.</p>
+</a>
+<a class="post-card" href="/es/blog/machu-picchu-en-2027/">
+<span class="post-tag">Blog · 24 de noviembre de 2026</span>
+<p class="post-title">Machu Picchu en 2027: cómo planificar y cuándo reservar</p>
+<p class="post-desc">Desde el 15 de diciembre de 2026 hay venta de entradas 2027 en Tu Boleto, hasta 365 días antes. Aforo, circuitos y trenes. Solicitamos las entradas apenas confirman, sujeto a disponibilidad.</p>
+</a>
+<a class="post-card" href="/es/blog/es-peru-bueno-para-luna-de-miel/">
+<span class="post-tag">Blog · 24 de noviembre de 2026</span>
+<p class="post-title">¿Es Perú bueno para una luna de miel?</p>
+<p class="post-desc">Sí, si el viaje es privado, sin apuro y gradual con la altura. Meses secos, días sugeridos y entradas sin garantía.</p>
+</a>
+<a class="post-card" href="/es/blog/peru-y-argentina-itinerario/">
+<span class="post-tag">Blog · 24 de noviembre de 2026</span>
+<p class="post-title">Perú y Argentina en un solo viaje</p>
+<p class="post-desc">Lima y Buenos Aires son las puertas de entrada. Iguazú y Buenos Aires están en Más allá del Perú. La Patagonia es coordinación de fechas. Los días son sugerencias.</p>
+</a>
+<a class="post-card" href="/es/blog/peru-y-galapagos-itinerario/">
+<span class="post-tag">Blog · 24 de noviembre de 2026</span>
+<p class="post-title">Perú y Galápagos en un solo viaje: cómo combinarlos</p>
+<p class="post-desc">No hay vuelo directo de Lima a Galápagos. La conexión es por Quito o Guayaquil. Cómo unir las islas con un Perú privado. Los días son una sugerencia.</p>
+</a>
+<a class="post-card" href="/es/blog/machu-picchu-diciembre-enero-temporada-de-lluvias/">
+<span class="post-tag">Blog · 23 de noviembre de 2026</span>
+<p class="post-title">Machu Picchu en diciembre y enero: ¿vale la pena en temporada de lluvias?</p>
+<p class="post-desc">Machu Picchu abre en diciembre y enero, en temporada de lluvias. Lluvia, circuitos, entradas y cómo planificar una visita privada con margen.</p>
+</a>
 <a class="post-card" href="/es/blog/visita-papa-leon-peru-noviembre-2026-consejos-viaje/">
 <span class="post-tag">Blog · 3 de noviembre de 2026</span>
 <p class="post-title">Viajar a Cusco y Machu Picchu durante la visita del papa León XIV (11 al 16 de noviembre de 2026)</p>

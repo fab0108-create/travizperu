@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://travizperu.com/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://travizperu.com/es/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/"/>
@@ -73,7 +73,7 @@
   <!-- DAILY: lastmod for /machu-picchu-train-status/ — same Lima date as dateModified and the STATUS block in machu-picchu-train-status/index.html -->
   <url>
     <loc>https://travizperu.com/machu-picchu-train-status/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -89,7 +89,7 @@
   </url>
   <url>
     <loc>https://travizperu.com/sacred-valley/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/sacred-valley/"/>
@@ -109,7 +109,7 @@
   </url>
   <url>
     <loc>https://travizperu.com/private-machu-picchu-tour/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/private-machu-picchu-tour/"/>
@@ -118,13 +118,21 @@
   </url>
   <url>
     <loc>https://travizperu.com/luxury-private-tours-peru/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://travizperu.com/private-peru-10-days/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/private-peru-10-days/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/private-peru-10-days/"/>
+  </url>
+  <url>
     <loc>https://travizperu.com/tailor-made-peru-itinerary-10-days/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/tailor-made-peru-itinerary-10-days/"/>
@@ -138,7 +146,7 @@
   </url>
   <url>
     <loc>https://travizperu.com/peru-family-private-tour/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/peru-family-private-tour/"/>
@@ -155,19 +163,25 @@
   </url>
   <url>
     <loc>https://travizperu.com/es/viaje-de-lujo-a-peru-a-medida/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://travizperu.com/es/luna-de-miel-en-peru/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://travizperu.com/es/promo-cusco-machu-picchu-febrero-2027/</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://travizperu.com/blog/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/"/>
@@ -176,12 +190,178 @@
   </url>
   <url>
     <loc>https://travizperu.com/es/blog/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/es/blog/villa-en-costa-rica-para-grupos/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/villa-en-costa-rica-para-grupos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/es/blog/villa-en-costa-rica-para-grupos/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/blog/huayna-picchu-or-machu-picchu-mountain/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/huayna-picchu-or-machu-picchu-mountain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/huayna-picchu-o-montana-machu-picchu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/huayna-picchu-or-machu-picchu-mountain/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/es/blog/huayna-picchu-o-montana-machu-picchu/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/huayna-picchu-or-machu-picchu-mountain/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/huayna-picchu-o-montana-machu-picchu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/huayna-picchu-or-machu-picchu-mountain/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/blog/sacred-valley-or-cusco-first/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/sacred-valley-or-cusco-first/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/valle-sagrado-o-cusco-primero/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/sacred-valley-or-cusco-first/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/es/blog/valle-sagrado-o-cusco-primero/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/sacred-valley-or-cusco-first/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/valle-sagrado-o-cusco-primero/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/sacred-valley-or-cusco-first/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/blog/private-peru-trip-2027-local-operator/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/private-peru-trip-2027-local-operator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/private-peru-trip-2027-local-operator/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/blog/peru-dmc-travel-agencies-2027/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/peru-dmc-travel-agencies-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/peru-dmc-travel-agencies-2027/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/blog/inti-raymi-2027/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/inti-raymi-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/inti-raymi-2027/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/blog/inca-trail-permits-2027/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/inca-trail-permits-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/inca-trail-permits-2027/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/blog/machu-picchu-in-2027/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/machu-picchu-in-2027/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/machu-picchu-en-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/machu-picchu-in-2027/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/es/blog/machu-picchu-en-2027/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/machu-picchu-in-2027/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/machu-picchu-en-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/machu-picchu-in-2027/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/blog/is-peru-good-for-a-honeymoon/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/is-peru-good-for-a-honeymoon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/es-peru-bueno-para-luna-de-miel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/is-peru-good-for-a-honeymoon/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/es/blog/es-peru-bueno-para-luna-de-miel/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/is-peru-good-for-a-honeymoon/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/es-peru-bueno-para-luna-de-miel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/is-peru-good-for-a-honeymoon/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/blog/peru-and-argentina-itinerary/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/peru-and-argentina-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/peru-y-argentina-itinerario/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/peru-and-argentina-itinerary/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/es/blog/peru-y-argentina-itinerario/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/peru-and-argentina-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/peru-y-argentina-itinerario/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/peru-and-argentina-itinerary/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/blog/peru-and-galapagos-itinerary/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/peru-and-galapagos-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/peru-y-galapagos-itinerario/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/peru-and-galapagos-itinerary/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/es/blog/peru-y-galapagos-itinerario/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/peru-and-galapagos-itinerary/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/peru-y-galapagos-itinerario/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/peru-and-galapagos-itinerary/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/blog/machu-picchu-december-january-rainy-season/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/machu-picchu-december-january-rainy-season/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/machu-picchu-diciembre-enero-temporada-de-lluvias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/machu-picchu-december-january-rainy-season/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/es/blog/machu-picchu-diciembre-enero-temporada-de-lluvias/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/machu-picchu-december-january-rainy-season/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/blog/machu-picchu-diciembre-enero-temporada-de-lluvias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/blog/machu-picchu-december-january-rainy-season/"/>
   </url>
   <url>
     <loc>https://travizperu.com/blog/pope-leo-peru-visit-november-2026-travel-tips/</loc>
@@ -203,7 +383,7 @@
   </url>
   <url>
     <loc>https://travizperu.com/blog/machu-picchu-train-guide/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/machu-picchu-train-guide/"/>
@@ -227,7 +407,7 @@
   </url>
   <url>
     <loc>https://travizperu.com/blog/how-many-days-in-peru/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/how-many-days-in-peru/"/>
@@ -471,7 +651,7 @@
   </url>
 <url>
 <loc>https://travizperu.com/tours/andean-classic/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-17</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/tours/andean-classic/"/>
@@ -479,7 +659,7 @@
 </url>
 <url>
 <loc>https://travizperu.com/tours/complete-peru/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-17</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/tours/complete-peru/"/>
@@ -487,7 +667,7 @@
 </url>
 <url>
 <loc>https://travizperu.com/tours/grand-expedition/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-17</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/tours/grand-expedition/"/>
@@ -545,7 +725,7 @@
   </url>
   <url>
     <loc>https://travizperu.com/blog/machu-picchu-for-seniors/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/machu-picchu-for-seniors/"/>
@@ -554,7 +734,7 @@
   </url>
   <url>
     <loc>https://travizperu.com/es/blog/machu-picchu-para-adultos-mayores/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/machu-picchu-for-seniors/"/>
@@ -581,7 +761,7 @@
   </url>
   <url>
     <loc>https://travizperu.com/blog/best-time-to-visit-peru/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/best-time-to-visit-peru/"/>
@@ -589,7 +769,7 @@
   </url>
   <url>
     <loc>https://travizperu.com/blog/peru-altitude-sickness-luxury-trip/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/blog/peru-altitude-sickness-luxury-trip/"/>
@@ -664,5 +844,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://travizperu.com/incentive-travel-peru/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://travizperu.com/es/viajes-de-incentivo-peru/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://travizperu.com/incentive-travel-peru/"/>
+  </url>
+  <url>
+    <loc>https://travizperu.com/machu-picchu-2027-guide/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>
