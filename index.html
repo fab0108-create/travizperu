@@ -318,6 +318,19 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
 .proof-quote{font-family:var(--font-serif);font-style:italic;font-size:1.02rem;line-height:1.55;color:var(--ink)}
 .proof-who{margin-top:.85rem;font-size:.82rem;font-weight:600;color:var(--gold)}
 @media(max-width:800px){.proof-grid{grid-template-columns:1fr}.hero-ctas{flex-direction:column;align-items:stretch}.hero-btn,.hero-btn-secondary{text-align:center;width:100%}#hero{height:calc(100svh - 4.75rem);max-height:calc(100svh - 4.75rem);min-height:0;align-items:flex-start;justify-content:center;padding:5.15rem 0 0;overflow:hidden}.hero-content{padding:0 1.15rem 12.2rem}.hero-title{font-size:1.68rem;margin-bottom:.65rem}.hero-sub{font-size:.92rem;margin-bottom:.85rem}.hero-label{margin-bottom:.5rem}.hero-content>p:not(.hero-label){margin-top:.4rem !important}.cred-list{justify-content:flex-start;font-size:.66rem;gap:.15rem .65rem}.cred-label{text-align:left}}
+#reel-teaser{padding:2rem 1.25rem 0;background:var(--cream)}
+#reel-teaser .reel-in{max-width:1100px;margin:0 auto;background:var(--white);border:1px solid var(--border);border-radius:4px;padding:1.25rem 1.4rem;display:grid;grid-template-columns:148px minmax(0,1fr);gap:1.2rem;align-items:center}
+#reel-teaser .yt-reel{position:relative;aspect-ratio:9/16;max-width:148px;width:100%;background:#111;overflow:hidden;border-radius:3px}
+#reel-teaser .yt-reel img,#reel-teaser .yt-reel iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+#reel-teaser .yt-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:transparent;border:0;cursor:pointer;padding:0}
+#reel-teaser .yt-play:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#reel-teaser .yt-play-icon{width:46px;height:46px;border-radius:50%;background:rgba(26,26,26,.72);display:flex;align-items:center;justify-content:center}
+#reel-teaser .yt-play-icon svg{width:18px;height:18px;margin-left:2px;fill:#fff}
+#reel-teaser h2{font-family:var(--font-serif);font-size:1.28rem;font-weight:400;margin:0 0 .4rem;color:var(--ink)}
+#reel-teaser p{margin:0 0 .85rem;color:var(--ink2);font-size:.92rem;line-height:1.55}
+#reel-teaser .reel-links{display:flex;flex-wrap:wrap;gap:.7rem 1.1rem;align-items:center}
+#reel-teaser .reel-links a{font-size:.84rem;font-weight:600;color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){#reel-teaser .reel-in{grid-template-columns:1fr;justify-items:center;text-align:center}#reel-teaser .reel-links{justify-content:center}}
 </style>
 <script src="/assets/seasonal/christmas.js" defer></script>
 </head>
@@ -400,6 +413,28 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
 
 <!-- EXPRESS QUOTE BANNER -->
 <section id="eq-banner"><div class="eq-in"><div><h2 data-en="Get my tailor-made quote" data-es="Cotizar mi viaje">Get my tailor-made quote</h2><p data-en="Choose a program, hotel category and number of travelers. 100% private, tailor-made by Francisco Arriz, founder." data-es="Elige programa, categoría y número de viajeros. 100 % privado y a medida, por Francisco Arriz, fundador.">Choose a program, hotel category and number of travelers. 100% private, tailor-made by Francisco Arriz, founder.</p></div><div class="eq-actions"><a class="eq-btn" href="/express-quote/" data-en="Get my tailor-made quote" data-es="Cotizar mi viaje">Get my tailor-made quote</a><a class="eq-btn eq-btn-wa" data-href-en="https://wa.me/51982521128?text=Hi%20Francisco%2C%20I%27d%20like%20to%20book%20a%20video%20call%20about%20a%20private%20trip%20to%20Peru." data-href-es="https://wa.me/51982521128?text=Hola%20Francisco%2C%20quisiera%20agendar%20una%20videollamada%20sobre%20un%20viaje%20privado%20a%20Per%C3%BA." href="https://wa.me/51982521128?text=Hi%20Francisco%2C%20I%27d%20like%20to%20book%20a%20video%20call%20about%20a%20private%20trip%20to%20Peru." data-en="Book a video call with Francisco" data-es="Agendar una videollamada con Francisco">Book a video call with Francisco</a></div></div></section>
+
+<!-- 35-SECOND REEL: below the fold, click-to-load -->
+<section id="reel-teaser">
+  <div class="reel-in">
+    <div class="yt-reel" data-yt-facade>
+      <img src="https://i.ytimg.com/vi/Gwyj2y7NRic/hqdefault.jpg" width="480" height="360" alt="Poster for the TravizPeru 35-second Peru and MICE reel." data-alt-en="Poster for the TravizPeru 35-second Peru and MICE reel." data-alt-es="Portada del reel de 35 segundos de TravizPeru sobre Perú y MICE." loading="lazy" decoding="async">
+      <button type="button" class="yt-play" aria-label="Play TravizPeru 35-second Peru &amp; MICE reel">
+        <span class="yt-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.14v13.72L19.06 12 8 5.14z"/></svg></span>
+      </button>
+    </div>
+    <div>
+      <p class="section-label" data-en="35-second reel" data-es="Reel de 35 segundos">35-second reel</p>
+      <h2 data-en="Peru and MICE, in 35 seconds" data-es="Perú y MICE, en 35 segundos">Peru and MICE, in 35 seconds</h2>
+      <p data-en="A short overview of private, tailor-made trips across Peru, plus corporate events, FAM trips, incentives, and MICE. Open the reel here, or continue on the groups and travel-advisor pages." data-es="Un resumen breve de viajes privados y a medida por el Perú, además de eventos corporativos, viajes FAM, incentivos y MICE. Reproduzca el reel aquí, o continúe en las páginas de grupos y de agencias.">A short overview of private, tailor-made trips across Peru, plus corporate events, FAM trips, incentives, and MICE. Open the reel here, or continue on the groups and travel-advisor pages.</p>
+      <div class="reel-links">
+        <a href="https://youtube.com/shorts/Gwyj2y7NRic" target="_blank" rel="noopener" data-en="Watch on YouTube" data-es="Ver en YouTube">Watch on YouTube</a>
+        <a href="/groups/" data-href-en="/groups/" data-href-es="/es/grupos/" data-en="Groups and events" data-es="Grupos y eventos">Groups and events</a>
+        <a href="/travel-advisors/" data-href-en="/travel-advisors/" data-href-es="/es/agentes-de-viaje/" data-en="Travel advisors" data-es="Agencias y asesores">Travel advisors</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- DESTINATIONS -->
 <section id="destinations">
@@ -849,6 +884,20 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
       : 'Un viaje privado a Perú, <em>diseñado a medida por su fundador</em>';
   }
   if (new URLSearchParams(location.search).get('lang') === 'es') location.replace('/es/');
+
+  document.querySelectorAll('[data-yt-facade]').forEach(function (box) {
+    var btn = box.querySelector('button');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/Gwyj2y7NRic?autoplay=1&rel=0';
+      iframe.title = 'TravizPeru — Private Peru Tours & MICE (35s)';
+      iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
+      iframe.setAttribute('allowfullscreen', '');
+      iframe.setAttribute('loading', 'lazy');
+      box.replaceChildren(iframe);
+    });
+  });
 </script>
 </body>
 </html>

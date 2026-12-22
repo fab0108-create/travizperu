@@ -47,7 +47,7 @@
       "description": "100% private, tailor-made Peru DMC and local operator for travel advisors. Hotels are 3-star and 4-star by default; luxury upgrades are available on request. Contact travizperu@gmail.com.",
       "inLanguage": "en",
       "datePublished": "2026-10-28",
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-22",
       "image": "https://travizperu.com/images/cusco-plaza.webp?v=20261014",
       "isPartOf": {
         "@id": "https://travizperu.com/#website"
@@ -98,6 +98,23 @@
           }
         }
       ]
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://travizperu.com/travel-advisors/#reel",
+      "name": "TravizPeru — Private Peru Tours & MICE (35s)",
+      "description": "A 35-second overview of TravizPeru private tailor-made Peru operations, FAM trips, incentives, and MICE across Peru for travel advisors and agencies.",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Gwyj2y7NRic/hqdefault.jpg",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/Gwyj2y7NRic",
+      "contentUrl": "https://youtube.com/shorts/Gwyj2y7NRic",
+      "duration": "PT35S",
+      "uploadDate": "2026-12-22",
+      "inLanguage": "en",
+      "publisher": {
+        "@type": "Organization",
+        "name": "TravizPeru",
+        "url": "https://travizperu.com/"
+      }
     }
   ]
 }
@@ -168,6 +185,21 @@ ol.steps li::before { content: counter(b2b); position: absolute; left: 1.15rem; 
 .foot-links a { color: var(--gold); text-decoration: none; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; }
 footer { border-top: 1px solid rgba(201,168,76,0.1); padding: 2.5rem 4rem; text-align: center; font-family: var(--font-ui); font-size: 0.7rem; letter-spacing: 0.1em; color: rgba(136,136,128,0.5); }
 footer a { color: var(--gold); text-decoration: none; }
+.reel-band { max-width: 980px; margin: 0 auto; padding: 3.2rem 2rem 0.4rem; }
+.reel-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 2.4rem; align-items: center; }
+.reel-band h2 { font-family: var(--font-display); font-size: 1.55rem; font-weight: 600; color: var(--gold-light); margin: 0 0 1rem; letter-spacing: 0.02em; }
+.reel-band p { margin: 0 0 1.1rem; color: rgba(250,248,244,0.88); font-weight: 300; }
+.reel-creds { font-family: var(--font-ui); font-size: 0.82rem; letter-spacing: 0.04em; color: var(--gray); }
+.reel-media { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
+.yt-reel { position: relative; aspect-ratio: 9 / 16; max-width: 320px; width: 100%; background: #000; overflow: hidden; border: 1px solid rgba(201,168,76,0.28); }
+.yt-reel img, .yt-reel iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.yt-play { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: transparent; border: 0; cursor: pointer; padding: 0; }
+.yt-play:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.yt-play-icon { width: 68px; height: 68px; border-radius: 50%; background: rgba(10,10,10,0.72); display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 18px rgba(0,0,0,0.4); }
+.yt-play-icon svg { width: 26px; height: 26px; margin-left: 3px; fill: #fff; }
+.yt-watch { font-family: var(--font-ui); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-light); text-decoration: none; }
+.yt-watch:hover { color: var(--gold); }
+.reel-band .btn-row { justify-content: flex-start; margin-top: 0.4rem; }
 @media (max-width: 700px) {
   nav { padding: 1rem 1.2rem; flex-wrap: wrap; row-gap: .7rem; }
   nav > span { width: 100%; justify-content: flex-start; gap: 1rem !important; }
@@ -175,6 +207,11 @@ footer a { color: var(--gold); text-decoration: none; }
   .photo-credit { padding-left: 1.5rem; padding-right: 1.5rem; }
   article { padding: 3rem 1.3rem 4rem; }
   footer { padding: 2rem 1.3rem; }
+}
+@media (max-width: 800px) {
+  .reel-band { padding: 2.4rem 1.3rem 0.2rem; }
+  .reel-grid { grid-template-columns: 1fr; gap: 1.6rem; }
+  .reel-media { order: -1; }
 }
 
 </style>
@@ -193,6 +230,28 @@ footer a { color: var(--gold); text-decoration: none; }
 </div>
 </div>
 <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Lascar_Cuzco_at_dusk_(Cuzco)_(4578174340).jpg">Jorge Láscar</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>. Resized for this page.</p>
+<section class="reel-band" id="reel" aria-labelledby="reel-title">
+  <div class="reel-grid">
+    <div>
+      <h2 id="reel-title">A 35-second overview for advisors</h2>
+      <p>Private tailor-made Peru operations, FAM trips, incentives, and MICE across Lima, Cusco, the Sacred Valley, Machu Picchu, Lake Titicaca, the Nazca Lines, and all of Peru. Hotels are 3★/4★ by default; higher categories are available on request.</p>
+      <p class="reel-creds">22 years in Peruvian tourism · Member of APOTUR AP030-11 · Constancia MINCETUR N.º 242-DGPDT</p>
+      <div class="btn-row">
+        <a href="https://wa.me/51982521128?text=Hello%20Francisco%2C%20I%20am%20a%20travel%20advisor%20interested%20in%20a%20private%20Peru%20trip" class="btn-primary btn-wa">Direct B2B WhatsApp</a>
+        <a href="https://wa.me/51982521128?text=Hello%20Francisco%2C%20I%20am%20a%20travel%20advisor%20and%20would%20like%20to%20schedule%20a%20video%20call" class="btn-primary btn-ghost">Schedule a video call with Francisco</a>
+      </div>
+    </div>
+    <div class="reel-media">
+      <div class="yt-reel" data-yt-facade>
+        <img src="https://i.ytimg.com/vi/Gwyj2y7NRic/hqdefault.jpg" width="480" height="360" alt="Poster for the TravizPeru 35-second Peru and MICE reel." loading="lazy" decoding="async">
+        <button type="button" class="yt-play" aria-label="Play TravizPeru 35-second Peru &amp; MICE reel">
+          <span class="yt-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.14v13.72L19.06 12 8 5.14z"/></svg></span>
+        </button>
+      </div>
+      <a class="yt-watch" href="https://youtube.com/shorts/Gwyj2y7NRic" target="_blank" rel="noopener">Watch on YouTube</a>
+    </div>
+  </div>
+</section>
 <article>
 <p class="byline">By Francisco Arriz Barrantes · Founder, TravizPeru · Member of APOTUR AP030-11 · <a href="https://travizperu.com/es/agentes-de-viaje/" hreflang="es" lang="es">Leer en español</a></p>
 
@@ -275,5 +334,20 @@ footer a { color: var(--gold); text-decoration: none; }
 </div>
 <span>&copy; 2026 TravizPeru · Francisco Arriz Barrantes · Member of APOTUR AP030-11 · <a href="https://travizperu.com/">travizperu.com</a></span>
 </footer>
+<script>
+  document.querySelectorAll('[data-yt-facade]').forEach(function (box) {
+    var btn = box.querySelector('button');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/Gwyj2y7NRic?autoplay=1&rel=0';
+      iframe.title = 'TravizPeru — Private Peru Tours & MICE (35s)';
+      iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
+      iframe.setAttribute('allowfullscreen', '');
+      iframe.setAttribute('loading', 'lazy');
+      box.replaceChildren(iframe);
+    });
+  });
+</script>
 </body>
 </html>

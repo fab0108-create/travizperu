@@ -275,6 +275,22 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
 .grp-cta p{max-width:620px;margin:0 auto 1.6rem;color:rgba(255,255,255,.82);line-height:1.7}
 .grp-cta .grp-btns{justify-content:center}
 @media(max-width:700px){.grp-hero{min-height:auto}.grp-inner{padding:5rem 1.2rem 3.2rem}.grp-lead{font-size:1rem}}
+.grp-reel{background:#14110d;color:#fff;padding:4.5rem 1.5rem;border-top:1px solid rgba(230,199,106,.18)}
+.grp-reel-inner{max-width:980px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:2.6rem;align-items:center}
+.grp-reel h2{font-family:var(--font-serif,Georgia,serif);font-weight:400;font-size:clamp(1.55rem,3vw,2.25rem);line-height:1.2;margin:0 0 .9rem}
+.grp-reel h2 em{font-style:italic;color:#E6C76A}
+.grp-reel-lead{font-size:1.02rem;line-height:1.7;color:rgba(255,255,255,.88);margin:0 0 1rem}
+.grp-reel-creds{font-size:.88rem;line-height:1.6;color:rgba(255,255,255,.72);margin:0 0 1.4rem}
+.grp-reel-media{display:flex;flex-direction:column;align-items:center;gap:.75rem}
+.yt-reel{position:relative;aspect-ratio:9/16;max-width:320px;width:100%;background:#000;overflow:hidden;border-radius:3px;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.yt-reel img,.yt-reel iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.yt-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:transparent;border:0;cursor:pointer;padding:0}
+.yt-play:focus-visible{outline:2px solid #E6C76A;outline-offset:3px}
+.yt-play-icon{width:68px;height:68px;border-radius:50%;background:rgba(10,8,5,.72);display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(0,0,0,.4)}
+.yt-play-icon svg{width:26px;height:26px;margin-left:3px;fill:#fff}
+.yt-watch{font-size:.84rem;color:rgba(255,255,255,.78);text-decoration:underline;text-underline-offset:3px}
+.yt-watch:hover{color:#E6C76A}
+@media(max-width:800px){.grp-reel{padding:3.4rem 1.2rem}.grp-reel-inner{grid-template-columns:1fr;gap:1.8rem}.grp-reel-media{order:-1}}
 </style>
 <style>#groups .grp-hero:first-child .grp-inner{padding-top:8rem}</style>
 <script type="application/ld+json">
@@ -314,6 +330,22 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
         "item": "https://travizperu.com/groups/"
       }
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "TravizPeru — Private Peru Tours & MICE (35s)",
+    "description": "A 35-second overview of private, tailor-made group travel, corporate events, incentives, and MICE across Lima, Cusco, the Sacred Valley, Machu Picchu, Lake Titicaca, the Nazca Lines, and all of Peru.",
+    "thumbnailUrl": "https://i.ytimg.com/vi/Gwyj2y7NRic/hqdefault.jpg",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/Gwyj2y7NRic",
+    "contentUrl": "https://youtube.com/shorts/Gwyj2y7NRic",
+    "duration": "PT35S",
+    "uploadDate": "2026-12-22",
+    "publisher": {
+      "@type": "Organization",
+      "name": "TravizPeru",
+      "url": "https://travizperu.com/"
+    }
   }
 ]
 </script>
@@ -367,6 +399,29 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
       <div class="grp-btns"><a href="/#contact" class="grp-btn">Request a group quote</a><a href="https://wa.me/51982521128" class="grp-btn wa">WhatsApp +51 982 521 128</a></div>
     </div>
     <p class="grp-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:View_of_the_Rainbow_mountain.jpg">Brian Jeffery Beggerly</a> / Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></p>
+  </div>
+  <div class="grp-reel" id="reel">
+    <div class="grp-reel-inner">
+      <div>
+        <p class="grp-label">35-second reel</p>
+        <h2>Private Peru for groups, <em>events, and MICE</em></h2>
+        <p class="grp-reel-lead">Private group travel, corporate events, incentives, and MICE across Lima, Cusco, the Sacred Valley, Machu Picchu, Lake Titicaca, and the Nazca Lines. Every program is private and tailor-made, with 3★/4★ hotels by default and higher categories only on request.</p>
+        <p class="grp-reel-creds">22 years in Peruvian tourism · Member of APOTUR AP030-11 · Constancia MINCETUR N.º 242-DGPDT</p>
+        <div class="grp-btns">
+          <a href="/express-quote/" class="grp-btn">Get a tailor-made quote</a>
+          <a href="https://wa.me/51982521128" class="grp-btn wa">WhatsApp video call with founder Francisco Arriz</a>
+        </div>
+      </div>
+      <div class="grp-reel-media">
+        <div class="yt-reel" data-yt-facade>
+          <img src="https://i.ytimg.com/vi/Gwyj2y7NRic/hqdefault.jpg" width="480" height="360" alt="Poster for the TravizPeru 35-second Peru and MICE reel." loading="lazy" decoding="async">
+          <button type="button" class="yt-play" aria-label="Play TravizPeru 35-second Peru &amp; MICE reel">
+            <span class="yt-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.14v13.72L19.06 12 8 5.14z"/></svg></span>
+          </button>
+        </div>
+        <a class="yt-watch" href="https://youtube.com/shorts/Gwyj2y7NRic" target="_blank" rel="noopener">Watch on YouTube</a>
+      </div>
+    </div>
   </div>
   <div class="grp-cta">
     <h3>Planning a group?</h3>
@@ -443,6 +498,19 @@ footer{background:var(--ink);color:rgba(255,255,255,.7);padding:4rem 3rem 2rem}
 <script>
   const nav = document.getElementById('nav');
   window.addEventListener('scroll', () => { nav.classList.toggle('scrolled', window.scrollY > 60); });
+  document.querySelectorAll('[data-yt-facade]').forEach(function (box) {
+    var btn = box.querySelector('button');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/Gwyj2y7NRic?autoplay=1&rel=0';
+      iframe.title = 'TravizPeru — Private Peru Tours & MICE (35s)';
+      iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
+      iframe.setAttribute('allowfullscreen', '');
+      iframe.setAttribute('loading', 'lazy');
+      box.replaceChildren(iframe);
+    });
+  });
 </script>
 </body>
 </html>
