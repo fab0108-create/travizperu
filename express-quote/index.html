@@ -1,4 +1,11 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="twitter:title" content="Express Quote | Cotiza al instante – TravizPeru">
+<meta name="twitter:description" content="Express Quote – instant price for private Sacred Valley &amp; Machu Picchu trips. Cotiza al instante.">
+<meta name="twitter:image" content="https://travizperu.com/images/machu-picchu.webp">
 <title>Express Quote | Cotiza al instante – TravizPeru</title><link rel="canonical" href="https://travizperu.com/express-quote/">
 <link rel="alternate" hreflang="en" href="https://travizperu.com/express-quote/">
 <link rel="alternate" hreflang="x-default" href="https://travizperu.com/express-quote/"><meta name="description" content="Express Quote – instant price for private Sacred Valley &amp; Machu Picchu trips. Cotiza al instante."><meta property="og:title" content="Express Quote | Cotiza al instante – TravizPeru"><meta property="og:description" content="Express Quote – instant price for private Sacred Valley &amp; Machu Picchu trips. Cotiza al instante."><meta property="og:url" content="https://travizperu.com/express-quote/"><meta property="og:image" content="https://travizperu.com/images/machu-picchu.webp"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Express Quote | Cotiza al instante – TravizPeru", "url": "https://travizperu.com/express-quote/", "inLanguage": "en"}</script>
@@ -17,7 +24,7 @@ select,input{width:100%;padding:10px;border:1px solid var(--border);border-radiu
 <label data-t="prog"></label><select id="p"><option value="hsv" data-t="hsv"></option><option value="esv" data-t="esv"></option><option value="other" data-t="other"></option></select>
 <details id="det" class="det"><summary data-t="dsum">Tour details / Detalles del tour</summary><div id="dbody"></div></details>
 <p class="note" id="dother" hidden></p>
-<label data-t="cat"></label><select id="k"><option value="comfort">Comfort</option><option value="standard">Standard</option><option value="superior" selected>Superior</option><option value="first">First class</option><option value="luxury">Luxury</option></select>
+<label data-t="cat"></label><select id="k"><option value="comfort">Comfort</option><option value="standard">Standard</option><option value="superior" selected>Superior</option><option value="first">First class</option><option value="premium">Premium</option></select>
 <label data-t="trav"></label><select id="n"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="9">9+</option></select>
 <label data-t="date"></label><input id="d" type="month" min="2026-01" max="2027-12" value="2026-12">
 <label data-t="contact"></label><input id="c" placeholder="email / WhatsApp">
@@ -26,7 +33,7 @@ select,input{width:100%;padding:10px;border:1px solid var(--border);border-radiu
 <form id="f" action="https://formsubmit.co/travizperu@gmail.com" method="POST" style="display:none"><input type="hidden" name="_subject" value="Express Quote – travizperu.com"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://travizperu.com/express-quote/?sent=1"><textarea name="quote" id="fq"></textarea><input name="contact" id="fc"></form>
 <script>
 // Solo precios finales por persona en USD, servicio privado.
-const P={"hsv":{"2026-12":{"comfort":{"1":1285,"2":813,"3t":697,"3s":[837,701],"4":645,"6":596,"8":583},"standard":{"1":1346,"2":831,"3t":703,"3s":[898,720],"4":663,"6":615,"8":602},"superior":{"1":1429,"2":867,"3t":772,"3s":[981,755],"4":700,"6":651,"8":637},"first":{"1":1562,"2":965,"3t":831,"3s":[1114,854],"4":797,"6":749,"8":736},"luxury":{"1":2328,"2":1329,"3t":1186,"3s":[1833,1205],"4":1143,"6":1093,"8":1082}},"2027":{"comfort":{"1":1322,"2":831,"3t":702,"3s":[869,718],"4":661,"6":611,"8":598},"standard":{"2":859},"superior":{"2":898},"first":{"2":994},"luxury":{"1":2323,"2":1334,"3t":1206,"3s":[1869,1221],"4":1164,"6":1114,"8":1101}}},"esv":{"2026-12":{"comfort":{"1":1669,"2":1021,"3t":866,"3s":[1072,871],"4":796,"6":743,"8":716},"standard":{"2":1044},"superior":{"2":1090},"first":{"2":1216},"luxury":{"1":2839,"2":1600,"3t":1431,"3s":[2195,1439],"4":1358,"6":1302,"8":1279}},"2027":{"comfort":{"1":1713,"2":1043,"3t":869,"3s":[1103,890],"4":813,"6":759,"8":731},"standard":{"2":1078},"superior":{"2":1128},"first":{"2":1253},"luxury":{"1":2844,"2":1613,"3t":1487,"3s":[2234,1459],"4":1382,"6":1328,"8":1300}}}};
+const P={"hsv":{"2026-12":{"comfort":{"1":1285,"2":813,"3t":697,"3s":[837,701],"4":645,"6":596,"8":583},"standard":{"1":1346,"2":831,"3t":703,"3s":[898,720],"4":663,"6":615,"8":602},"superior":{"1":1429,"2":867,"3t":772,"3s":[981,755],"4":700,"6":651,"8":637},"first":{"1":1562,"2":965,"3t":831,"3s":[1114,854],"4":797,"6":749,"8":736},"premium":{"1":2328,"2":1329,"3t":1186,"3s":[1833,1205],"4":1143,"6":1093,"8":1082}},"2027":{"comfort":{"1":1322,"2":831,"3t":702,"3s":[869,718],"4":661,"6":611,"8":598},"standard":{"2":859},"superior":{"2":898},"first":{"2":994},"premium":{"1":2323,"2":1334,"3t":1206,"3s":[1869,1221],"4":1164,"6":1114,"8":1101}}},"esv":{"2026-12":{"comfort":{"1":1669,"2":1021,"3t":866,"3s":[1072,871],"4":796,"6":743,"8":716},"standard":{"2":1044},"superior":{"2":1090},"first":{"2":1216},"premium":{"1":2839,"2":1600,"3t":1431,"3s":[2195,1439],"4":1358,"6":1302,"8":1279}},"2027":{"comfort":{"1":1713,"2":1043,"3t":869,"3s":[1103,890],"4":813,"6":759,"8":731},"standard":{"2":1078},"superior":{"2":1128},"first":{"2":1253},"premium":{"1":2844,"2":1613,"3t":1487,"3s":[2234,1459],"4":1382,"6":1328,"8":1300}}}};
 const T={en:{sub:"Instant price for your private Peru trip",prog:"Program",hsv:"Historic Sacred Valley 6D/5N – arrive in Cusco, straight to the Sacred Valley (Urubamba 2 nights, Cusco 3)",esv:"Eternal Sacred Valley 8D/7N – Lima 2 nights, Sacred Valley (Urubamba) 2, Cusco 3",other:"Other program (e.g. Peru Express, Special Peru, Magic of the Sacred Valley) – custom",cat:"Hotel category",trav:"Adults",occ:{"1":"single room","2":"double room","3t":"triple room","3s":"1 single + 1 double","4":"2 double rooms","6":"3 double rooms","8":"4 double rooms"},ad:"adults",or:"or",date:"Travel month",contact:"Email or WhatsApp",pp:"per person",tot:"Group total:",card:"Total if paying by card (+5%):",ref:"2027 reference rate.",
 ask:"We quote this combination tailor-made. Send us your details and we reply within a few hours.",otherask:"We build the version with the Sacred Valley first (better for altitude). Ask us and we reply within a few hours.",wa:"Confirm on WhatsApp",send:"Send request",pay:"Book a video call with Francisco",paynote:"",
 legal:"Private services. Reference price in USD, subject to availability; we confirm within a few hours. Flights NOT included (international or Lima–Cusco). Machu Picchu tickets subject to confirmation.",dsum:"Tour details"},
@@ -58,7 +65,7 @@ hsv:`<div class="ph">
 <p>
 <strong>Not included:</strong> international and Lima–Cusco flights. Meals, tips, travel insurance and anything not listed above are confirmed in your quote.</p>
 <p>
-<strong>Altitude:</strong> sleeps first at 2,871 m (Urubamba), then 3,399 m (Cusco); Machu Picchu is lower, about 2,430 m. Starting low follows CDC advice to ascend gradually. Talk to your doctor before any high-altitude trip. <a href="/blog/peru-altitude-sickness-luxury-trip/">Altitude guide</a>
+<strong>Altitude:</strong> sleeps first at 2,871 m (Urubamba), then 3,399 m (Cusco); Machu Picchu is lower, about 2,430 m. Starting low follows CDC advice to ascend gradually. Talk to your doctor before any high-altitude trip. <a href="/blog/peru-altitude-sickness/">Altitude guide</a>
 </p>
 <p>
 <strong>Best time:</strong> driest May–September; May and September are quieter than June–August. Rainy season roughly December–March (wettest Jan–Feb); Machu Picchu stays open all year. <a href="/blog/best-time-to-visit-peru/">Best time to visit</a>
@@ -87,7 +94,7 @@ esv:`<div class="ph">
 <p>
 <strong>Not included:</strong> international and Lima–Cusco flights. Meals, tips, travel insurance and anything not listed above are confirmed in your quote.</p>
 <p>
-<strong>Altitude:</strong> Lima is at sea level and has almost no rain. You sleep at 2,871 m (Urubamba), then 3,399 m (Cusco); Machu Picchu is lower, about 2,430 m. Starting low follows CDC advice to ascend gradually. Talk to your doctor before any high-altitude trip. <a href="/blog/peru-altitude-sickness-luxury-trip/">Altitude guide</a>
+<strong>Altitude:</strong> Lima is at sea level and has almost no rain. You sleep at 2,871 m (Urubamba), then 3,399 m (Cusco); Machu Picchu is lower, about 2,430 m. Starting low follows CDC advice to ascend gradually. Talk to your doctor before any high-altitude trip. <a href="/blog/peru-altitude-sickness/">Altitude guide</a>
 </p>
 <p>
 <strong>Best time:</strong> driest May–September; May and September are quieter than June–August. Rainy season roughly December–March (wettest Jan–Feb); Machu Picchu stays open all year. Lima is sunny December–April and grey but rarely wet June–September. <a href="/blog/best-time-to-visit-peru/">Best time to visit</a>
@@ -118,7 +125,7 @@ hsv:`<div class="ph">
 <p>
 <strong>No incluye:</strong> vuelos internacionales ni Lima–Cusco. Comidas, propinas, seguro de viaje y todo lo no indicado arriba se confirman en tu cotización.</p>
 <p>
-<strong>Altitud:</strong> primero duermes a 2.871 m (Urubamba), luego a 3.399 m (Cusco); Machu Picchu es más bajo, unos 2.430 m. Empezar abajo sigue la recomendación del CDC de subir gradualmente. Consulta a tu médico antes de viajar en altura. <a href="/blog/peru-altitude-sickness-luxury-trip/">Guía de altura</a>
+<strong>Altitud:</strong> primero duermes a 2.871 m (Urubamba), luego a 3.399 m (Cusco); Machu Picchu es más bajo, unos 2.430 m. Empezar abajo sigue la recomendación del CDC de subir gradualmente. Consulta a tu médico antes de viajar en altura. <a href="/blog/peru-altitude-sickness/">Guía de altura</a>
 </p>
 <p>
 <strong>Mejor época:</strong> lo más seco es mayo–septiembre; mayo y septiembre con menos gente que junio–agosto. Lluvias aprox. diciembre–marzo (más fuertes ene–feb); Machu Picchu abre todo el año. <a href="/blog/best-time-to-visit-peru/">Mejor época</a>
@@ -147,7 +154,7 @@ esv:`<div class="ph">
 <p>
 <strong>No incluye:</strong> vuelos internacionales ni Lima–Cusco. Comidas, propinas, seguro de viaje y todo lo no indicado arriba se confirman en tu cotización.</p>
 <p>
-<strong>Altitud:</strong> Lima está al nivel del mar y casi no llueve. Duermes a 2.871 m (Urubamba) y luego a 3.399 m (Cusco); Machu Picchu es más bajo, unos 2.430 m. Empezar abajo sigue la recomendación del CDC de subir gradualmente. Consulta a tu médico antes de viajar en altura. <a href="/blog/peru-altitude-sickness-luxury-trip/">Guía de altura</a>
+<strong>Altitud:</strong> Lima está al nivel del mar y casi no llueve. Duermes a 2.871 m (Urubamba) y luego a 3.399 m (Cusco); Machu Picchu es más bajo, unos 2.430 m. Empezar abajo sigue la recomendación del CDC de subir gradualmente. Consulta a tu médico antes de viajar en altura. <a href="/blog/peru-altitude-sickness/">Guía de altura</a>
 </p>
 <p>
 <strong>Mejor época:</strong> lo más seco es mayo–septiembre; mayo y septiembre con menos gente que junio–agosto. Lluvias aprox. diciembre–marzo (más fuertes ene–feb); Machu Picchu abre todo el año. Lima soleada diciembre–abril y gris pero casi sin lluvia junio–septiembre. <a href="/blog/best-time-to-visit-peru/">Mejor época</a>

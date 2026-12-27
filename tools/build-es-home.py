@@ -23,7 +23,7 @@ ES_LINKS = {
     "/el-nino/": "/es/el-nino/",
     "/groups/": "/es/grupos/",
     "/incentive-travel-peru/": "/es/viajes-de-incentivo-peru/",
-    "/luxury-private-tours-peru/": "/es/viaje-de-lujo-a-peru-a-medida/",
+    "/private-tailor-made-peru-tours/": "/es/viaje-privado-a-peru-a-medida/",
     "/peru-costa-rica/": "/es/peru-y-costa-rica/",
     "/peru-honeymoon/": "/es/luna-de-miel-en-peru/",
     "/private-machu-picchu-tour/": "/es/tour-privado-machu-picchu/",
@@ -98,12 +98,12 @@ doc = doc.replace('<meta name="google-site-verification" content="OpFL78vq6LeKjG
 
 # Structured data: translate the three journey descriptions
 for en, es in {
-    "Andean Classic, from 5 days: the Sacred Valley, a private Machu Picchu guided tour and Cusco, with 5-star hotels. Tailor-made, price on request.":
-        "Clásico Andino, desde 5 días: Valle Sagrado, visita guiada privada a Machu Picchu y Cusco, con hoteles 5 estrellas. A medida, precio a consultar.",
-    "Complete Peru, from 10 days: Lima, Cusco, the Sacred Valley, Machu Picchu and Lake Titicaca, with 5-star hotels and internal flights. Price on request.":
-        "Perú Completo, desde 10 días: Lima, Cusco, Valle Sagrado, Machu Picchu y Lago Titicaca, con hoteles 5 estrellas y vuelos internos. Precio a consultar.",
-    "Grand Expedition, from 15 days: the Andes, Machu Picchu and the Amazon rainforest, with luxury lodges and a 100% bespoke itinerary. Price on request.":
-        "Gran Expedición, desde 15 días: los Andes, Machu Picchu y la Amazonía, con lodges de lujo e itinerario 100% a medida. Precio a consultar.",
+    "Andean Classic, from 5 days: the Sacred Valley, a private Machu Picchu guided tour and Cusco, with 3-star and 4-star hotels by default. Tailor-made, price on request.":
+        "Clásico Andino, desde 5 días: Valle Sagrado, visita guiada privada a Machu Picchu y Cusco, con hoteles 3 y 4 estrellas por defecto. A medida, precio a consultar.",
+    "Complete Peru, from 10 days: Lima, Cusco, the Sacred Valley, Machu Picchu and Lake Titicaca, with 3-star and 4-star hotels by default and internal flights. Price on request.":
+        "Perú Completo, desde 10 días: Lima, Cusco, Valle Sagrado, Machu Picchu y Lago Titicaca, con hoteles 3 y 4 estrellas por defecto y vuelos internos. Precio a consultar.",
+    "Grand Expedition, from 15 days: the Andes, Machu Picchu and the Amazon rainforest, with Amazon lodges and a 100% bespoke itinerary. Price on request.":
+        "Gran Expedición, desde 15 días: los Andes, Machu Picchu y la Amazonía, con lodges amazónicos e itinerario 100% a medida. Precio a consultar.",
     '"name": "TravizPeru journey styles"': '"name": "Estilos de viaje de TravizPeru"',
     '"name": "Andean Classic"': '"name": "Clásico Andino"',
     '"name": "Complete Peru"': '"name": "Perú Completo"',
@@ -148,7 +148,7 @@ for en, es in {
         'placeholder="Cuéntanos tu viaje ideal por Perú: fechas, intereses, necesidades especiales..."',
     '<p class="footer-col-title">Contact</p>': '<p class="footer-col-title">Contacto</p>',
     '<span>© 2026 TravizPeru · Lima, Peru</span>': '<span>© 2026 TravizPeru · Lima, Perú</span>',
-    '<li><a href="/es/viaje-de-lujo-a-peru-a-medida/">Español</a></li>': '<li><a href="/" hreflang="en">English</a></li>',
+    '<li><a href="/es/viaje-privado-a-peru-a-medida/">Español</a></li>': '<li><a href="/" hreflang="en">English</a></li>',
 }.items():
     doc = doc.replace(en, es)
 
