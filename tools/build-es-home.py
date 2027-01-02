@@ -169,5 +169,20 @@ doc = doc.replace('text += "\\nTravelers: " + travelers;', 'text += "\\nViajeros
 doc = doc.replace('text += "\\n\\nMessage: " + msg;', 'text += "\\n\\nMensaje: " + msg;')
 doc = doc.replace("_subject: 'TravizPeru — New quote request'", "_subject: 'TravizPeru — Nueva solicitud de cotización (ES)'")
 
+# Spanish home uses the Spanish presentation Short, not the English MICE reel.
+doc = doc.replace("Gwyj2y7NRic", "d6xApAPndwI")
+doc = doc.replace(
+    'aria-label="Play TravizPeru 35-second Peru &amp; MICE reel"',
+    'aria-label="Reproducir el video de 37 segundos de TravizPeru sobre viajes privados a medida"',
+)
+doc = doc.replace(
+    "iframe.title = 'TravizPeru — Private Peru Tours & MICE (35s)';",
+    "iframe.title = 'Viajes privados a medida en Perú | TravizPeru (Lima, Cusco, Machu Picchu y más)';",
+)
+doc = doc.replace(
+    "<!-- 35-SECOND REEL: below the fold, click-to-load -->",
+    "<!-- VIDEO DE 37 SEGUNDOS: debajo del pliegue, carga al hacer clic -->",
+)
+
 (ROOT / "es" / "index.html").write_text(doc, encoding="utf-8")
 print("Wrote es/index.html")
